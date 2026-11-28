@@ -5,6 +5,8 @@ public partial class PressurePlate : StaticBody2D
 {
 	[Signal]	
 	public delegate void PlateActivatedEventHandler();
+	[Signal]	
+	public delegate void PlateDeactivatedEventHandler();
 
 	private Area2D _area;
 
@@ -13,15 +15,26 @@ public partial class PressurePlate : StaticBody2D
 	{
 		_area = GetNode<Area2D>("Area2D");
 
-		_area.BodyEntered += OnBodyEntered;
+		_area.AreaEntered += OnAreaEntered;
+		_area.BodyExited += OnBodyExited;
 	}
-	private void OnBodyEntered(Node2D body)
+	private void OnAreaEntered(Area2D area)
+	{
+		if(area.IsInGroup("BULLET"))
+		{
+			GD.Print("Target activated!");
+
+			EmitSignal(SignalName.PlateActivated);
+		}
+	}
+
+	private void OnBodyExited(Node2D body)
 	{
 		if(body.IsInGroup("player"))
 		{
-			GD.Print("Pressure plate activated!");
+			GD.Print("Pressure plate deactivated!");
 
-			EmitSignal(SignalName.PlateActivated);
+			EmitSignal(SignalName.PlateDeactivated);
 		}
 	}
 }

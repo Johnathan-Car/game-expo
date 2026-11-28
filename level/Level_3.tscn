@@ -3,18 +3,19 @@
 [ext_resource type="TileSet" uid="uid://b4j73oa34pfkb" path="res://GameExpo Files/Assets/Tilemaps/tileSet2.tres" id="1_4lcfb"]
 [ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="10_hriet"]
 [ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="10_hrlyt"]
-[ext_resource type="Texture2D" uid="uid://deyx80t2k6v4d" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_spikes_deactivate/tile007.png" id="11_sassa"]
 [ext_resource type="PackedScene" uid="uid://wnr07idgeirq" path="res://packedScenes/UI/ui.tscn" id="12_k11mu"]
 [ext_resource type="PackedScene" uid="uid://cxsb7uo0gxofi" path="res://packedScenes/player/player.tscn" id="12_sassa"]
 [ext_resource type="PackedScene" uid="uid://cjqrrwsqaa6u6" path="res://packedScenes/items/key_card.tscn" id="13_314ph"]
 [ext_resource type="PackedScene" uid="uid://b1rg13t1n4pgm" path="res://packedScenes/spawnLocation/spawnMarker.tscn" id="13_dut5s"]
 [ext_resource type="PackedScene" uid="uid://iph7heyh7a4r" path="res://packedScenes/platforms/platform.tscn" id="13_hrlyt"]
-[ext_resource type="Texture2D" uid="uid://ci11grr1bjc3y" path="res://GameExpo Files/Assets/Items/Target.png" id="13_k11mu"]
 [ext_resource type="PackedScene" uid="uid://bv8qk8iwib2md" path="res://packedScenes/items/star.tscn" id="14_hrlyt"]
 [ext_resource type="PackedScene" uid="uid://nxkhmi12go8b" path="res://packedScenes/traps/trap_laser.tscn" id="15_314ph"]
 [ext_resource type="PackedScene" uid="uid://ctrixavkhu5bg" path="res://packedScenes/traps/trap_spike.tscn" id="15_dut5s"]
 [ext_resource type="PackedScene" uid="uid://b1cr7oomjphee" path="res://packedScenes/enemies/gunner/gunner.tscn" id="15_u41n2"]
 [ext_resource type="PackedScene" uid="uid://jauxjs5i578d" path="res://packedScenes/enemies/walker/walker.tscn" id="16_314ph"]
+[ext_resource type="PackedScene" uid="uid://geqdehxpopw1" path="res://packedScenes/interactableEnvironment/pressure_door.tscn" id="16_u41n2"]
+[ext_resource type="PackedScene" uid="uid://bx1ptem1xkhga" path="res://packedScenes/interactableEnvironment/glass_door.tscn" id="16_vb3ao"]
+[ext_resource type="PackedScene" uid="uid://g8o4qw8afmu" path="res://packedScenes/interactableEnvironment/target.tscn" id="17_u41n2"]
 
 [sub_resource type="DrawableTexture2D" id="DrawableTexture2D_4v6l2"]
 
@@ -47,82 +48,10 @@ position = Vector2(2278, 547)
 scale = Vector2(0.25, 0.25)
 texture = ExtResource("10_hriet")
 
-[node name="GlassDoor" type="Sprite2D" parent="." unique_id=705885851]
-modulate = Color(1, 0.21960784, 0.99607843, 1)
-position = Vector2(185, 544)
-scale = Vector2(0.26, 0.26)
-texture = ExtResource("10_hriet")
-
-[node name="GlassDoor2" type="Sprite2D" parent="." unique_id=586392593]
-modulate = Color(1, 0.21960784, 0.99607843, 1)
-position = Vector2(1157, 48)
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("10_hriet")
-
-[node name="GlassDoor3" type="Sprite2D" parent="." unique_id=1878700234]
-modulate = Color(1, 0.21960784, 0.99607843, 1)
-position = Vector2(1157, -79.99999)
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("10_hriet")
-
-[node name="GlassDoor4" type="Sprite2D" parent="." unique_id=1007716120]
-modulate = Color(1, 0.21960784, 0.99607843, 1)
-position = Vector2(1157, -208.99997)
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("10_hriet")
-
-[node name="UnpoweredDoor" type="Sprite2D" parent="." unique_id=1008756341]
-modulate = Color(0.21960784, 0.21960784, 0.38431373, 1)
-position = Vector2(414.99997, 465)
-rotation = 1.5707964
-scale = Vector2(0.5, 0.4)
-texture = ExtResource("10_hriet")
-
-[node name="UnpoweredDoor2" type="Sprite2D" parent="." unique_id=938851613]
-modulate = Color(0.49411765, 0.44313726, 0.7372549, 1)
-position = Vector2(1160, 160.00002)
-scale = Vector2(0.235, 0.13)
-texture = ExtResource("10_hriet")
-
-[node name="UnpoweredDoor3" type="Sprite2D" parent="." unique_id=250797450]
-modulate = Color(0.49411765, 0.44313726, 0.7372549, 1)
-position = Vector2(1197, 160.00002)
-scale = Vector2(0.235, 0.13)
-texture = ExtResource("10_hriet")
-
-[node name="UnpoweredDoor4" type="Sprite2D" parent="." unique_id=331760591]
-modulate = Color(0.49411765, 0.44313726, 0.7372549, 1)
-position = Vector2(1235, 160.00002)
-scale = Vector2(0.235, 0.13)
-texture = ExtResource("10_hriet")
-
-[node name="PressurePlate" type="Sprite2D" parent="." unique_id=1972020869]
-position = Vector2(135, 572)
-scale = Vector2(1.2, 2.18)
-texture = ExtResource("11_sassa")
-
-[node name="Target" type="Sprite2D" parent="." unique_id=727632035]
-position = Vector2(136, 570.00006)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("13_k11mu")
-
-[node name="Target2" type="Sprite2D" parent="." unique_id=916935333]
-position = Vector2(1190.0001, 63.000004)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("13_k11mu")
-
-[node name="Target3" type="Sprite2D" parent="." unique_id=1630584857]
-position = Vector2(1190.0001, -60.000004)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("13_k11mu")
-
-[node name="Target4" type="Sprite2D" parent="." unique_id=235578999]
-position = Vector2(1190.0001, -186)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("13_k11mu")
-
 [node name="Player" parent="." unique_id=712376501 node_paths=PackedStringArray("UI", "SpawnPoint", "Fade") instance=ExtResource("12_sassa")]
 position = Vector2(2196, 584)
+collision_layer = 7
+collision_mask = 7
 UI = NodePath("UI")
 SpawnPoint = NodePath("../spawnMarker")
 Fade = NodePath("DeathFadeOut")
@@ -146,6 +75,13 @@ position = Vector2(1021.00006, 464.00003)
 
 [node name="Platform3" parent="." unique_id=245161462 instance=ExtResource("13_hrlyt")]
 position = Vector2(357.00003, 543)
+collision_layer = 4
+collision_mask = 4
+
+[node name="Platform18" parent="." unique_id=404795335 instance=ExtResource("13_hrlyt")]
+position = Vector2(1035, 72.000015)
+collision_layer = 4
+collision_mask = 4
 
 [node name="Platform4" parent="." unique_id=616400027 instance=ExtResource("13_hrlyt")]
 position = Vector2(459, 499.00006)
@@ -176,18 +112,23 @@ position = Vector2(150.00002, 387)
 
 [node name="Platform13" parent="." unique_id=856994704 instance=ExtResource("13_hrlyt")]
 position = Vector2(1033.0001, 144)
-
-[node name="Platform14" parent="." unique_id=573154956 instance=ExtResource("13_hrlyt")]
-position = Vector2(1033.0001, 70)
+collision_layer = 4
+collision_mask = 4
 
 [node name="Platform15" parent="." unique_id=1880198369 instance=ExtResource("13_hrlyt")]
 position = Vector2(1033.0001, -0.99999976)
+collision_layer = 4
+collision_mask = 4
 
 [node name="Platform16" parent="." unique_id=1596832281 instance=ExtResource("13_hrlyt")]
 position = Vector2(1033.0001, -69.00001)
+collision_layer = 4
+collision_mask = 4
 
 [node name="Platform17" parent="." unique_id=321137 instance=ExtResource("13_hrlyt")]
 position = Vector2(1033.0001, -146)
+collision_layer = 4
+collision_mask = 4
 
 [node name="spawnMarker" parent="." unique_id=284729761 instance=ExtResource("13_dut5s")]
 position = Vector2(2245, 582)
@@ -205,35 +146,19 @@ position = Vector2(1164, 590)
 position = Vector2(1280, 590)
 
 [node name="Trap_Spike3" parent="." unique_id=1019542637 instance=ExtResource("15_dut5s")]
-position = Vector2(1117, 304)
-
-[node name="Trap_Spike4" parent="." unique_id=1556189037 instance=ExtResource("15_dut5s")]
-position = Vector2(1165, 304)
-TimerOffset = 0.0
+position = Vector2(1098, 304)
 
 [node name="Trap_Spike5" parent="." unique_id=2103137940 instance=ExtResource("15_dut5s")]
-position = Vector2(1213, 304)
-
-[node name="Trap_Spike6" parent="." unique_id=566556863 instance=ExtResource("15_dut5s")]
-position = Vector2(1261, 304)
-TimerOffset = 0.0
+position = Vector2(1200, 304)
 
 [node name="Trap_Spike7" parent="." unique_id=1692582011 instance=ExtResource("15_dut5s")]
-position = Vector2(1309, 304)
-
-[node name="Trap_Spike8" parent="." unique_id=84809783 instance=ExtResource("15_dut5s")]
-position = Vector2(1357, 304)
-TimerOffset = 0.0
+position = Vector2(1305, 304)
 
 [node name="Trap_Spike9" parent="." unique_id=1814802391 instance=ExtResource("15_dut5s")]
 position = Vector2(1405, 304)
 
-[node name="Trap_Spike10" parent="." unique_id=1331169800 instance=ExtResource("15_dut5s")]
-position = Vector2(1453, 304)
-TimerOffset = 0.0
-
 [node name="Trap_Spike11" parent="." unique_id=1055478477 instance=ExtResource("15_dut5s")]
-position = Vector2(1501, 304)
+position = Vector2(1505, 304)
 
 [node name="Trap_Laser" parent="." unique_id=96654910 instance=ExtResource("15_314ph")]
 position = Vector2(1227, 562)
@@ -284,3 +209,51 @@ position = Vector2(-16.666706, 0)
 
 [node name="PatrolPointB" type="Marker2D" parent="gunner4" unique_id=333566664]
 position = Vector2(15.33326, 0)
+
+[node name="PressureFloor" parent="." unique_id=597577897 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
+position = Vector2(415.99997, 465.00003)
+rotation = 1.5707964
+scale = Vector2(0.4, 0.4)
+_pressurePlate = NodePath("../Target5")
+
+[node name="Target5" parent="." unique_id=1422826097 instance=ExtResource("17_u41n2")]
+position = Vector2(137, 570.00006)
+
+[node name="PressureDoor" parent="." unique_id=2110170403 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
+position = Vector2(1160, 160)
+scale = Vector2(0.13, 0.13)
+_pressurePlate = NodePath("../Target6")
+
+[node name="PressureDoor2" parent="." unique_id=752615371 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
+position = Vector2(1197, 160)
+scale = Vector2(0.13, 0.13)
+_pressurePlate = NodePath("../Target7")
+
+[node name="PressureDoor3" parent="." unique_id=1747121878 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
+position = Vector2(1235, 160)
+scale = Vector2(0.13, 0.13)
+_pressurePlate = NodePath("../Target8")
+
+[node name="Target6" parent="." unique_id=2065440913 instance=ExtResource("17_u41n2")]
+position = Vector2(1190, 61)
+
+[node name="Target7" parent="." unique_id=2063103791 instance=ExtResource("17_u41n2")]
+position = Vector2(1189, -62)
+
+[node name="Target8" parent="." unique_id=1850012715 instance=ExtResource("17_u41n2")]
+position = Vector2(1190, -189)
+
+[node name="GlassDoor5" parent="." unique_id=1840871100 instance=ExtResource("16_vb3ao")]
+position = Vector2(189, 543)
+
+[node name="GlassDoor6" parent="." unique_id=1113461445 instance=ExtResource("16_vb3ao")]
+position = Vector2(1157, 47)
+scale = Vector2(0.2, 0.2)
+
+[node name="GlassDoor7" parent="." unique_id=593436854 instance=ExtResource("16_vb3ao")]
+position = Vector2(1157, -79.99999)
+scale = Vector2(0.2, 0.2)
+
+[node name="GlassDoor8" parent="." unique_id=225319699 instance=ExtResource("16_vb3ao")]
+position = Vector2(1157, -208)
+scale = Vector2(0.2, 0.2)

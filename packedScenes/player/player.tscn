@@ -178,6 +178,8 @@ animations = [{
 size = Vector2(37.5, 31)
 
 [node name="Player" type="CharacterBody2D" unique_id=712376501 groups=["player"]]
+collision_layer = 3
+collision_mask = 3
 script = ExtResource("1_v0kym")
 SavePointScene = ExtResource("2_sp377")
 DeathFloatDuration = 2.0

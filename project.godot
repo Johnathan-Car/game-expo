@@ -30,6 +30,7 @@ WEAK="The weak platform"
 COLLECTABLE="Key or Star"
 TRAP="Any traps that would kill the player"
 enemy=""
+BULLET="PlasmaBolt"
 
 [input]
 

@@ -35,8 +35,9 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="plasmaBolt" type="Area2D" unique_id=746208672]
+[node name="plasmaBolt" type="Area2D" unique_id=746208672 groups=["BULLET"]]
 script = ExtResource("1_861m1")
+MaxDistance = 5000.0
 
 [node name="CharacterBody2D" type="CollisionShape2D" parent="." unique_id=55996761]
 shape = SubResource("CircleShape2D_0somn")
