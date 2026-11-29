@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://bv8qk8iwib2md"]
 
 [ext_resource type="Texture2D" uid="uid://dka58spgy04tj" path="res://GameExpo Files/Assets/Items/Star.png" id="1_hw7km"]
+[ext_resource type="Script" uid="uid://dukb7axfc2twf" path="res://packedScenes/items/Star.cs" id="1_twy13"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2st0w"]
 size = Vector2(30, 28)
 
 [node name="Star" type="StaticBody2D" unique_id=1929158988 groups=["COLLECTABLE"]]
+script = ExtResource("1_twy13")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=294189153]
 position = Vector2(0, 2)
