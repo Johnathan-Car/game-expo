@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dkx5aq4lobwxw"]
 
 [ext_resource type="TileSet" uid="uid://b4j73oa34pfkb" path="res://GameExpo Files/Assets/Tilemaps/tileSet2.tres" id="1_ejt80"]
+[ext_resource type="Script" uid="uid://c08lasp24lapt" path="res://autoload/LevelController.cs" id="1_wcti0"]
 [ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="9_ux4pm"]
 [ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="10_st46j"]
 [ext_resource type="PackedScene" uid="uid://cxsb7uo0gxofi" path="res://packedScenes/player/player.tscn" id="12_31dcd"]
@@ -19,6 +20,8 @@
 [ext_resource type="PackedScene" uid="uid://c3twwem3od5gv" path="res://packedScenes/UI/camera_text.tscn" id="17_6i8fd"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
+script = ExtResource("1_wcti0")
+LevelId = 4
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1487749490]
 scale = Vector2(2, 2)
@@ -91,7 +94,6 @@ position = Vector2(583.00006, -94)
 
 [node name="Player" parent="." unique_id=712376501 node_paths=PackedStringArray("UI", "SpawnPoint", "Fade") instance=ExtResource("12_31dcd")]
 position = Vector2(157, 7)
-SavePointScene = null
 UI = NodePath("UI")
 SpawnPoint = NodePath("../spawnMarker")
 Fade = NodePath("DeathFadeOut")
@@ -176,6 +178,7 @@ position = Vector2(641, -4)
 
 [node name="Star" parent="." unique_id=1929158988 groups=["STAR"] instance=ExtResource("14_506ao")]
 position = Vector2(2269, -37)
+LevelId = 4
 
 [node name="Trap_Spike" parent="." unique_id=716427772 instance=ExtResource("15_506ao")]
 position = Vector2(612, 16)

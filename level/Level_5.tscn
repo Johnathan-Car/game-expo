@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://btguob75uqjib"]
 
 [ext_resource type="TileSet" uid="uid://b4j73oa34pfkb" path="res://GameExpo Files/Assets/Tilemaps/tileSet2.tres" id="1_7h3r7"]
+[ext_resource type="Script" uid="uid://c08lasp24lapt" path="res://autoload/LevelController.cs" id="1_jyct5"]
 [ext_resource type="Texture2D" uid="uid://buecs3g202pgy" path="res://GameExpo Files/Assets/Flyer/FlyingEnemyspritesheet.png" id="5_crv4i"]
 [ext_resource type="PackedScene" uid="uid://g8o4qw8afmu" path="res://packedScenes/interactableEnvironment/target.tscn" id="7_jyct5"]
 [ext_resource type="PackedScene" uid="uid://bx1ptem1xkhga" path="res://packedScenes/interactableEnvironment/glass_door.tscn" id="7_qicwp"]
@@ -132,6 +133,8 @@ animations = [{
 }]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
+script = ExtResource("1_jyct5")
+LevelId = 5
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1487749490]
 scale = Vector2(2, 2)
@@ -447,6 +450,7 @@ position = Vector2(380, 616)
 
 [node name="Star" parent="." unique_id=1929158988 groups=["STAR"] instance=ExtResource("21_e6xlv")]
 position = Vector2(853, 575)
+LevelId = 5
 
 [node name="KeyCard" parent="." unique_id=493158505 groups=["KEYCARD"] instance=ExtResource("22_qicwp")]
 position = Vector2(147, -1637)

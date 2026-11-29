@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bkhpacll7c4qx"]
 
 [ext_resource type="TileSet" uid="uid://b4j73oa34pfkb" path="res://GameExpo Files/Assets/Tilemaps/tileSet2.tres" id="1_2fx2p"]
+[ext_resource type="Script" uid="uid://c08lasp24lapt" path="res://autoload/LevelController.cs" id="1_mbl8p"]
 [ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="8_4oyh7"]
 [ext_resource type="PackedScene" uid="uid://wnr07idgeirq" path="res://packedScenes/UI/ui.tscn" id="10_4exvx"]
 [ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="10_8jdg1"]
@@ -17,6 +18,8 @@
 [ext_resource type="PackedScene" uid="uid://c3twwem3od5gv" path="res://packedScenes/UI/camera_text.tscn" id="15_tpi3k"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
+script = ExtResource("1_mbl8p")
+LevelId = 2
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1487749490]
 scale = Vector2(2, 2)
@@ -82,13 +85,13 @@ position = Vector2(1048, 502)
 
 [node name="Star" parent="." unique_id=1929158988 groups=["STAR"] instance=ExtResource("12_mbl8p")]
 position = Vector2(1939, 376)
+LevelId = 2
 
 [node name="Trap_Laser" parent="." unique_id=96654910 instance=ExtResource("14_mbl8p")]
 position = Vector2(1330, 370)
 
 [node name="Trap_Laser2" parent="." unique_id=118289604 instance=ExtResource("14_mbl8p")]
 position = Vector2(440, 560)
-TimerOffset = 0.0
 
 [node name="flyer" parent="." unique_id=34506200 instance=ExtResource("14_bpkg2")]
 position = Vector2(1088, 323)

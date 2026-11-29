@@ -8,6 +8,7 @@ size = Vector2(842, 69)
 [node name="Trap_Water" type="StaticBody2D" unique_id=2142204749 groups=["TRAP"]]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=972542735]
+texture_filter = 1
 scale = Vector2(0.82, 0.3)
 texture = ExtResource("1_f0nhw")
 

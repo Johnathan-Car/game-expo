@@ -43,6 +43,8 @@ public partial class PlasmaBolt : Area2D
             return;
         }
 
+        GD.Print(body);
+        GD.Print("Plasma death");
         HitTiles();
     }
 
