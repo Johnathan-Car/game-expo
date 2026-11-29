@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cystkxc1n7shc"]
+
+[ext_resource type="Script" uid="uid://cabk7pks38wig" path="res://packedScenes/lobbyDoors/LobbyDoor.cs" id="1_pj4oc"]
+[ext_resource type="Texture2D" uid="uid://b4bq1g2uh25d5" path="res://GameExpo Files/Assets/Doors/doorRed.png" id="2_tswhm"]
+[ext_resource type="Texture2D" uid="uid://bp2h8np338ig4" path="res://GameExpo Files/Assets/Doors/doorGreenOpen.png" id="3_73gjx"]
+[ext_resource type="Texture2D" uid="uid://cqlfuubg3ir1b" path="res://GameExpo Files/Assets/Doors/doorGreenClosed.png" id="4_ryorl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t7d6i"]
+atlas = ExtResource("2_tswhm")
+region = Rect2(0, 0, 50, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjj3p"]
+atlas = ExtResource("3_73gjx")
+region = Rect2(0, 0, 50, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlxoh"]
+atlas = ExtResource("4_ryorl")
+region = Rect2(0, 0, 50, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cwsd6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7d6i")
+}],
+"loop": 1,
+"name": &"locked",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjj3p")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlxoh")
+}],
+"loop": 1,
+"name": &"unlock",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cwsd6"]
+radius = 46.010868
+
+[node name="LobbyDoor" type="Area2D" unique_id=1751574409]
+scale = Vector2(2, 2)
+script = ExtResource("1_pj4oc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=661805182]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_cwsd6")
+animation = &"locked"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2026848194]
+shape = SubResource("CircleShape2D_cwsd6")
+
+[node name="Prompt" type="Label" parent="." unique_id=244797325]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 3.0

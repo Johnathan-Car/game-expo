@@ -8,6 +8,7 @@ public partial class Player : CharacterBody2D
     [Export] public Ui UI;
     [Export] public Marker2D SpawnPoint;
     [Export] public DeathFadeOut Fade;
+    [Export] public int LevelId = 1;
     public const float JumpVelocity = -400.0f;
     public const float Acceleration = 8.0f;
     public const float Deceleration = 12.0f;
@@ -17,6 +18,8 @@ public partial class Player : CharacterBody2D
     private bool _deathStarted = false;
     private bool _reloadedSave = false;
     private Polygon2D _savePointDot;
+    private bool _hasKey = false;
+    private bool _hasStar = false;
 
     // Death float mode
     private bool _deathFloatMode = false;
@@ -38,6 +41,7 @@ public partial class Player : CharacterBody2D
         _animation.Play("idle");
         GlobalPosition = SpawnPoint.GlobalPosition;
         respawnPoint = this.GlobalPosition;
+        _hasKey = false;
     }
 
     public override void _PhysicsProcess(double delta)
@@ -68,6 +72,7 @@ public partial class Player : CharacterBody2D
             {
                 if (SavePointScene != null)
                 {
+                    //GD.Print("saved");
                     respawnPoint = GlobalPosition;
                     CreateSavePointDot();
                     _hasSaved = true;
@@ -172,7 +177,7 @@ public partial class Player : CharacterBody2D
                 // Weak Platform
                 if (collider.IsInGroup("WEAK"))
                 {
-                    GD.Print("The player touched a Weak Platform!");
+                    //GD.Print("The player touched a Weak Platform!");
 
                     // Delete the Weak Platform
                     DeleteWeakPlatformDelay(collider);
@@ -181,29 +186,34 @@ public partial class Player : CharacterBody2D
                 // Traps
                 if(collider.IsInGroup("TRAP"))
                 {
-                    GD.Print("The player touched a Trap!");
+                    //GD.Print("The player touched a Trap!");
                     _playerHit = true;
-                    GD.Print(_playerHit);
+                   // GD.Print(_playerHit);
                 }
 
+                
                 // Collectables
                 if (collider.IsInGroup("COLLECTABLE"))
                 {
-                    GD.Print("The player touched a Collectable!");
-                    if(collider.IsInGroup("KEYCARD"))
+                    if (collider.IsInGroup("KEYCARD"))
                     {
-                        GD.Print("The player touched a Keycard!");   
-                        UI.ChangeImage("res://GameExpo Files/Assets/Items/key_card.png");               
+                        GD.Print("The player touched a Keycard!");
+                        UI.ChangeImage("res://GameExpo Files/Assets/Items/key_card.png");
+                        _hasKey = true;
                     }
-                    else if(collider.IsInGroup("STAR"))
+                    else if (collider.IsInGroup("STAR"))
                     {
                         GD.Print("The player touched a Star!");
-                        UI.ChangeImage2("res://GameExpo Files/Assets/Items/Star.png");           
+                        UI.ChangeImage2("res://GameExpo Files/Assets/Items/Star.png");
+
+                        // Record this level's collectible star
+                        _hasStar = true;
                     }
+
                     // Delete the Collectable
                     collider.QueueFree();
-                    
                 }
+
             }
             //
 
@@ -278,11 +288,16 @@ public partial class Player : CharacterBody2D
 
     public void kill()
     {
+        //change
+        _playerHit = true;
+        /*
         respawn();
 
         _deathFloatMode = true;
-        _deathFloatTimer = DeathFloatDuration;
+        _deathFloatTimer = DeathFloatDuration;*/
     }
+
+     
     private void CreateSavePointDot()
     {
         if (SavePointScene == null)
@@ -322,9 +337,14 @@ public partial class Player : CharacterBody2D
 
     public bool hasKey() {
         //retturn key status
-        GD.Print("player keycheck not done, right now just returns true");
-        return true;
+        return _hasKey;
         }
+
+    public bool hasStar()
+    {
+        //retturn key status
+        return _hasStar;
+    }
 
     public void respawn()
     {
