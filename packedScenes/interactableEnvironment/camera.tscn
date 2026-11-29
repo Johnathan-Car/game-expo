@@ -6,6 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vbkay"]
 size = Vector2(33, 15)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4v6l2"]
+size = Vector2(155, 167)
+
 [node name="Camera" type="StaticBody2D" unique_id=1985037826]
 script = ExtResource("1_twj44")
 
@@ -16,3 +19,9 @@ texture = ExtResource("2_vbkay")
 position = Vector2(0.5, -7.5)
 shape = SubResource("RectangleShape2D_vbkay")
 disabled = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=297102878]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=691507472]
+position = Vector2(0, 36.5)
+shape = SubResource("RectangleShape2D_4v6l2")
