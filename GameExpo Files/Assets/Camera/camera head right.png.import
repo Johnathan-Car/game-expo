@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7dwty3yg8e5x"
-path="res://.godot/imported/camera head.png-b1a5cd17d908a59baa6f4cf3ce3c4517.ctex"
+uid="uid://bpomc18on7y20"
+path="res://.godot/imported/camera head right.png-2f027f530c60fd5465b7d69173f4f489.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://GameExpo Files/Assets/Camera/camera head.png"
-dest_files=["res://.godot/imported/camera head.png-b1a5cd17d908a59baa6f4cf3ce3c4517.ctex"]
+source_file="res://GameExpo Files/Assets/Camera/camera head right.png"
+dest_files=["res://.godot/imported/camera head right.png-2f027f530c60fd5465b7d69173f4f489.ctex"]
 
 [params]
 

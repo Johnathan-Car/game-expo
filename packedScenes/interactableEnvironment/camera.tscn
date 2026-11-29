@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://csgdduphmjyt8"]
+
+[ext_resource type="Script" uid="uid://w6yx0fsupaiq" path="res://packedScenes/interactableEnvironment/Camera.cs" id="1_twj44"]
+[ext_resource type="Texture2D" uid="uid://bpomc18on7y20" path="res://GameExpo Files/Assets/Camera/camera head right.png" id="2_vbkay"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vbkay"]
+size = Vector2(33, 15)
+
+[node name="Camera" type="StaticBody2D" unique_id=1985037826]
+script = ExtResource("1_twj44")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1927229483]
+texture = ExtResource("2_vbkay")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=665217700]
+position = Vector2(0.5, -7.5)
+shape = SubResource("RectangleShape2D_vbkay")
+disabled = true

@@ -12,9 +12,9 @@
 [ext_resource type="PackedScene" uid="uid://iph7heyh7a4r" path="res://packedScenes/platforms/platform.tscn" id="13_qvqi0"]
 [ext_resource type="PackedScene" uid="uid://cjqrrwsqaa6u6" path="res://packedScenes/items/key_card.tscn" id="13_u3v7k"]
 [ext_resource type="PackedScene" uid="uid://cbocj0urjdlxv" path="res://packedScenes/interactableEnvironment/pressure_plate.tscn" id="14_qvqi0"]
-[ext_resource type="PackedScene" uid="uid://bx1ptem1xkhga" path="res://packedScenes/interactableEnvironment/glass_door.tscn" id="15_gcyl3"]
 [ext_resource type="PackedScene" uid="uid://jauxjs5i578d" path="res://packedScenes/enemies/walker/walker.tscn" id="15_ophcd"]
 [ext_resource type="PackedScene" uid="uid://geqdehxpopw1" path="res://packedScenes/interactableEnvironment/pressure_door.tscn" id="15_u3v7k"]
+[ext_resource type="PackedScene" uid="uid://csgdduphmjyt8" path="res://packedScenes/interactableEnvironment/camera.tscn" id="16_ophcd"]
 
 [sub_resource type="DrawableTexture2D" id="DrawableTexture2D_4v6l2"]
 
@@ -132,5 +132,6 @@ position = Vector2(-23.333334, 0)
 [node name="PatrolPointB" type="Marker2D" parent="walker" unique_id=1887475522]
 position = Vector2(243.33334, 0)
 
-[node name="GlassDoor" parent="." unique_id=1840871100 instance=ExtResource("15_gcyl3")]
-position = Vector2(2145, 543)
+[node name="Camera" parent="." unique_id=1985037826 node_paths=PackedStringArray("Player") instance=ExtResource("16_ophcd")]
+position = Vector2(2093, 534)
+Player = NodePath("../Player")
