@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cuhbrvpgte532"
+path="res://.godot/imported/freesound_community-elevator-ding-at-arenco-tower-dubai-38520.mp3-8558a62fdb0296d7ff274fe1b5b7fbfc.mp3str"
+
+[deps]
+
+source_file="res://audio/sound effects/Environmental Objects/Door/freesound_community-elevator-ding-at-arenco-tower-dubai-38520.mp3"
+dest_files=["res://.godot/imported/freesound_community-elevator-ding-at-arenco-tower-dubai-38520.mp3-8558a62fdb0296d7ff274fe1b5b7fbfc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
