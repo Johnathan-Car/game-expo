@@ -49,6 +49,7 @@ offset_left = -359.0
 offset_top = -211.0
 offset_right = -359.0
 offset_bottom = -211.0
+mouse_filter = 1
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=546587938]
 zoom = Vector2(1.6, 1.6)

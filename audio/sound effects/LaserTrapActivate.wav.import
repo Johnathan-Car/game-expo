@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bqbk6aidkft1e"
+path="res://.godot/imported/LaserTrapActivate.wav-3e295df5bbf66adf3a7537980e54d287.sample"
+
+[deps]
+
+source_file="res://audio/sound effects/LaserTrapActivate.wav"
+dest_files=["res://.godot/imported/LaserTrapActivate.wav-3e295df5bbf66adf3a7537980e54d287.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
