@@ -42,6 +42,7 @@ public partial class Player : CharacterBody2D
         GlobalPosition = SpawnPoint.GlobalPosition;
         respawnPoint = this.GlobalPosition;
         _hasKey = false;
+        GD.Print(_hasKey);
     }
 
     public override void _PhysicsProcess(double delta)
@@ -214,6 +215,15 @@ public partial class Player : CharacterBody2D
                     collider.QueueFree();
                 }
 
+                if (collider.IsInGroup("CAGE"))
+                {
+                    GD.Print("The player touched a Cage!");
+                    if (_hasKey == true)
+                    {
+                        GD.Print("The player has the Key! Deleting the Cage.");
+                        collider.QueueFree();
+                    }
+                }
             }
             //
 
