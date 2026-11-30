@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://d3drxb3r12h25"
-path="res://.godot/imported/LaserGunShot.wav-0b4a1579eaa771aff7726fe1216929b5.sample"
+path="res://.godot/imported/LaserGunShot.wav-318a11bc8da9dbca19f17776ab6a7332.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/LaserGunShot.wav"
-dest_files=["res://.godot/imported/LaserGunShot.wav-0b4a1579eaa771aff7726fe1216929b5.sample"]
+source_file="res://audio/sound effects/Enemies/Gunner/LaserGunShot.wav"
+dest_files=["res://.godot/imported/LaserGunShot.wav-318a11bc8da9dbca19f17776ab6a7332.sample"]
 
 [params]
 

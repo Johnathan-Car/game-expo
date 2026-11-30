@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bcg11cm1l5mi2"
+path="res://.godot/imported/monume-dark-techno-background-music-457043.mp3-f31c5a6834319c67d36cdae7c7cd890e.mp3str"
+
+[deps]
+
+source_file="res://audio/music/Level Music/Level3&4 Music/monume-dark-techno-background-music-457043.mp3"
+dest_files=["res://.godot/imported/monume-dark-techno-background-music-457043.mp3-f31c5a6834319c67d36cdae7c7cd890e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
