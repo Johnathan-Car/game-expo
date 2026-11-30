@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://u1k7svdalx0q"]
+
+[ext_resource type="Script" uid="uid://88yesg6mo0k6" path="res://level/MainMenu/TheMainMenu.cs" id="1_ou6wn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtd5m"]
+bg_color = Color(0.5128995, 0.83997923, 0.9498603, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xcxe7"]
+bg_color = Color(0.6297569, 0.8669897, 0.4536426, 1)
+
+[node name="TheMainMenu" type="Control" unique_id=2140344611]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ou6wn")
+
+[node name="MainMenuScreen" type="Panel" parent="." unique_id=277269571]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jtd5m")
+
+[node name="StartButton" type="Button" parent="MainMenuScreen" unique_id=158930592]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.083000004
+anchor_bottom = 0.048
+offset_left = 482.0
+offset_top = 163.0
+offset_right = 612.384
+offset_bottom = 194.896
+theme_override_font_sizes/font_size = 40
+text = "Start Game"
+
+[node name="SettingsButton" type="Button" parent="MainMenuScreen" unique_id=786398606]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.083000004
+anchor_bottom = 0.048
+offset_left = 482.0
+offset_top = 291.0
+offset_right = 612.384
+offset_bottom = 322.896
+theme_override_font_sizes/font_size = 40
+text = "Controls"
+
+[node name="SettingsMenuScreen" type="Panel" parent="." unique_id=2068056582]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xcxe7")
+
+[node name="ReturnButton" type="Button" parent="SettingsMenuScreen" unique_id=1877884321]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.083000004
+anchor_bottom = 0.048
+offset_left = 482.0
+offset_top = 428.0
+offset_right = 612.384
+offset_bottom = 459.896
+theme_override_font_sizes/font_size = 40
+text = "Back
+"
+
+[node name="AudioText" type="Label" parent="SettingsMenuScreen" unique_id=426569105]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 117.0
+offset_right = 148.0
+offset_bottom = 151.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_font_sizes/font_size = 24
+text = "Audio"
+
+[node name="AudioOn" type="Button" parent="SettingsMenuScreen" unique_id=682501869]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 88.0
+offset_right = 238.0
+offset_bottom = 136.0
+text = "On"
+
+[node name="AudioOff" type="Button" parent="SettingsMenuScreen" unique_id=1190458847]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 154.0
+offset_right = 238.0
+offset_bottom = 202.0
+text = "Off"
+
+[node name="ControlsText" type="Label" parent="SettingsMenuScreen" unique_id=1815651961]
+layout_mode = 0
+offset_left = 598.0
+offset_top = 117.0
+offset_right = 665.0
+offset_bottom = 151.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_font_sizes/font_size = 24
+text = "Controls"
+
+[node name="ControlsList" type="Label" parent="SettingsMenuScreen" unique_id=965646187]
+layout_mode = 0
+offset_left = 715.0
+offset_top = 117.0
+offset_right = 813.0
+offset_bottom = 151.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_font_sizes/font_size = 24
+text = "Left 
+Right
+Jump
+Hide
+Save-State
+Load-State
+Menu UI"
+
+[node name="ControlsList2" type="Label" parent="SettingsMenuScreen" unique_id=1120619773]
+layout_mode = 0
+offset_left = 866.0
+offset_top = 117.0
+offset_right = 973.0
+offset_bottom = 225.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_font_sizes/font_size = 24
+text = "A
+D
+Spacebar
+X
+F
+BackSpace
+Tab"
+
+[connection signal="pressed" from="MainMenuScreen/StartButton" to="." method="StartButtonPressed"]
+[connection signal="pressed" from="MainMenuScreen/SettingsButton" to="." method="SettingsButtonPressed"]
+[connection signal="pressed" from="SettingsMenuScreen/ReturnButton" to="." method="ReturnButtonPressed"]
+[connection signal="pressed" from="SettingsMenuScreen/AudioOn" to="." method="AudioOnButtonPressed"]
+[connection signal="pressed" from="SettingsMenuScreen/AudioOff" to="." method="AudioOffButtonPressed"]
