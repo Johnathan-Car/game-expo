@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cg3bo0eony58o"
-path="res://.godot/imported/TargetActivate.wav-4c4366ffa31b0f44a1cbd281eb1fd7b8.sample"
+path="res://.godot/imported/TargetActivate.wav-0d91578eb7e01452a48110a614aa8a29.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/TargetActivate.wav"
-dest_files=["res://.godot/imported/TargetActivate.wav-4c4366ffa31b0f44a1cbd281eb1fd7b8.sample"]
+source_file="res://audio/sound effects/Environmental Objects/TargetActivate.wav"
+dest_files=["res://.godot/imported/TargetActivate.wav-0d91578eb7e01452a48110a614aa8a29.sample"]
 
 [params]
 

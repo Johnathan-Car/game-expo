@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ka3qu6xplew5"
+path="res://.godot/imported/futuristic_music_by_kris_klavenes_final_v2_13.01.2020.mp3-bdd96063e3b58a9b8b99ee6a068616b2.mp3str"
+
+[deps]
+
+source_file="res://audio/music/Extra Music/futuristic_music_by_kris_klavenes_final_v2_13.01.2020.mp3"
+dest_files=["res://.godot/imported/futuristic_music_by_kris_klavenes_final_v2_13.01.2020.mp3-bdd96063e3b58a9b8b99ee6a068616b2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

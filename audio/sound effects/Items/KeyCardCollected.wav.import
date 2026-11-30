@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://d3cpdhjrr1myn"
-path="res://.godot/imported/KeyCardCollected.wav-397e9efc1b6ebfdfa0d151fd10fd7fc6.sample"
+path="res://.godot/imported/KeyCardCollected.wav-9d0a8c3d3ca770bde82ef31a608e3619.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/KeyCardCollected.wav"
-dest_files=["res://.godot/imported/KeyCardCollected.wav-397e9efc1b6ebfdfa0d151fd10fd7fc6.sample"]
+source_file="res://audio/sound effects/Items/KeyCardCollected.wav"
+dest_files=["res://.godot/imported/KeyCardCollected.wav-9d0a8c3d3ca770bde82ef31a608e3619.sample"]
 
 [params]
 

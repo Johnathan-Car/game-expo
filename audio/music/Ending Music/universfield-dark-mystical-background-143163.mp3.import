@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8oqqskyfeers"
+path="res://.godot/imported/universfield-dark-mystical-background-143163.mp3-493e7c4b423021e90f6429a62a8d9a14.mp3str"
+
+[deps]
+
+source_file="res://audio/music/Ending Music/universfield-dark-mystical-background-143163.mp3"
+dest_files=["res://.godot/imported/universfield-dark-mystical-background-143163.mp3-493e7c4b423021e90f6429a62a8d9a14.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

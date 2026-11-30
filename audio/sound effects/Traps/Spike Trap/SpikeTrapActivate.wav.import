@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b70ngxnrnnj1"
-path="res://.godot/imported/SpikeTrapActivate.wav-c5adec7c8fa30819a8aefcb220dbe939.sample"
+path="res://.godot/imported/SpikeTrapActivate.wav-b665de7ab92abaf4aa2bbdd98c924729.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/SpikeTrapActivate.wav"
-dest_files=["res://.godot/imported/SpikeTrapActivate.wav-c5adec7c8fa30819a8aefcb220dbe939.sample"]
+source_file="res://audio/sound effects/Traps/Spike Trap/SpikeTrapActivate.wav"
+dest_files=["res://.godot/imported/SpikeTrapActivate.wav-b665de7ab92abaf4aa2bbdd98c924729.sample"]
 
 [params]
 

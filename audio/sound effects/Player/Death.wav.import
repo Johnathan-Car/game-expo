@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://840v7to55nf4"
-path="res://.godot/imported/Death.wav-ed63bfba52cb3f68b6074d4c9c3b3f24.sample"
+path="res://.godot/imported/Death.wav-11cc9e96529f3c46632487555547026e.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/Death.wav"
-dest_files=["res://.godot/imported/Death.wav-ed63bfba52cb3f68b6074d4c9c3b3f24.sample"]
+source_file="res://audio/sound effects/Player/Death.wav"
+dest_files=["res://.godot/imported/Death.wav-11cc9e96529f3c46632487555547026e.sample"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cu5bs6yoes4ne"
-path="res://.godot/imported/LaserTrapActivate2.wav-e6f7ebeaeee3e963e2b06b748c27dbd9.sample"
+path="res://.godot/imported/LaserTrapActivate2.wav-74f7cd92f04e54a9bf3c52614c5c81b7.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/LaserTrapActivate2.wav"
-dest_files=["res://.godot/imported/LaserTrapActivate2.wav-e6f7ebeaeee3e963e2b06b748c27dbd9.sample"]
+source_file="res://audio/sound effects/Traps/Laser Trap/LaserTrapActivate2.wav"
+dest_files=["res://.godot/imported/LaserTrapActivate2.wav-74f7cd92f04e54a9bf3c52614c5c81b7.sample"]
 
 [params]
 

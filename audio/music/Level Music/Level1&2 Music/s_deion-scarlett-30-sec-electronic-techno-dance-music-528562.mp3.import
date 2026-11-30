@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cxti8kbn7fa1v"
+path="res://.godot/imported/s_deion-scarlett-30-sec-electronic-techno-dance-music-528562.mp3-b57bed041dda8fcf3487d04e26960ea3.mp3str"
+
+[deps]
+
+source_file="res://audio/music/Level Music/Level1&2 Music/s_deion-scarlett-30-sec-electronic-techno-dance-music-528562.mp3"
+dest_files=["res://.godot/imported/s_deion-scarlett-30-sec-electronic-techno-dance-music-528562.mp3-b57bed041dda8fcf3487d04e26960ea3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

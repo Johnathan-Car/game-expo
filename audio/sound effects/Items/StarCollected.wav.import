@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://due5kvims63lm"
-path="res://.godot/imported/StarCollected.wav-bff0bfc398a9901c18581ce6eb95a528.sample"
+path="res://.godot/imported/StarCollected.wav-136d61e50909bc4fc57ba38b4c4b971e.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/StarCollected.wav"
-dest_files=["res://.godot/imported/StarCollected.wav-bff0bfc398a9901c18581ce6eb95a528.sample"]
+source_file="res://audio/sound effects/Items/StarCollected.wav"
+dest_files=["res://.godot/imported/StarCollected.wav-136d61e50909bc4fc57ba38b4c4b971e.sample"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://lg54uuxptnpm"
-path="res://.godot/imported/FlyerExplosion.wav-08394d16d62be3b175b4af1e5b42471a.sample"
+path="res://.godot/imported/FlyerExplosion.wav-931b52181c6040f3fd37b22f36dc846d.sample"
 
 [deps]
 
-source_file="res://audio/sound effects/FlyerExplosion.wav"
-dest_files=["res://.godot/imported/FlyerExplosion.wav-08394d16d62be3b175b4af1e5b42471a.sample"]
+source_file="res://audio/sound effects/Enemies/Flyer/FlyerExplosion.wav"
+dest_files=["res://.godot/imported/FlyerExplosion.wav-931b52181c6040f3fd37b22f36dc846d.sample"]
 
 [params]
 

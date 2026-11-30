@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://4emgw3fcgk8g"
+path="res://.godot/imported/commboo-retroid-380318.mp3-c2e414465dc3b4b7204a7f0290c89d0a.mp3str"
+
+[deps]
+
+source_file="res://audio/music/Level Music/Level5 Music/commboo-retroid-380318.mp3"
+dest_files=["res://.godot/imported/commboo-retroid-380318.mp3-c2e414465dc3b4b7204a7f0290c89d0a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
