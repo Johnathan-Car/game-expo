@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://u1k7svdalx0q"]
 
 [ext_resource type="Script" uid="uid://88yesg6mo0k6" path="res://level/MainMenu/TheMainMenu.cs" id="1_ou6wn"]
+[ext_resource type="Texture2D" uid="uid://ba80go3dtcn1e" path="res://level/MainMenu/MainMenuImage.png" id="2_eagrn"]
 [ext_resource type="FontFile" uid="uid://bjpr5t15di3tf" path="res://fonts/Exo_2/Exo2-VariableFont_wght.ttf" id="2_xcxe7"]
+[ext_resource type="Texture2D" uid="uid://c0lrsnjpd0x3f" path="res://level/MainMenu/MainMenuImage2.png" id="4_vyeex"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtd5m"]
 bg_color = Color(0.5128995, 0.83997923, 0.9498603, 1)
@@ -19,11 +21,17 @@ grow_vertical = 2
 script = ExtResource("1_ou6wn")
 
 [node name="MainMenuScreen" type="Panel" parent="." unique_id=277269571]
-visible = false
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_jtd5m")
+
+[node name="TextureRect" type="TextureRect" parent="MainMenuScreen" unique_id=342338744]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 679.39716
+scale = Vector2(1.02, 1.02)
+texture = ExtResource("2_eagrn")
 
 [node name="StartButton" type="Button" parent="MainMenuScreen" unique_id=158930592]
 layout_mode = 1
@@ -52,10 +60,17 @@ theme_override_font_sizes/font_size = 40
 text = "Controls"
 
 [node name="SettingsMenuScreen" type="Panel" parent="." unique_id=2068056582]
+visible = false
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_xcxe7")
+
+[node name="TextureRect" type="TextureRect" parent="SettingsMenuScreen" unique_id=38268216]
+layout_mode = 0
+offset_right = 1152.0212
+offset_bottom = 680.0
+texture = ExtResource("4_vyeex")
 
 [node name="ReturnButton" type="Button" parent="SettingsMenuScreen" unique_id=1877884321]
 layout_mode = 1
@@ -73,10 +88,10 @@ text = "Back
 
 [node name="AudioText" type="Label" parent="SettingsMenuScreen" unique_id=426569105]
 layout_mode = 0
-offset_left = 81.0
-offset_top = 117.0
-offset_right = 148.0
-offset_bottom = 151.0
+offset_left = 27.0
+offset_top = 155.0
+offset_right = 94.0
+offset_bottom = 189.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
@@ -84,27 +99,27 @@ text = "Audio"
 
 [node name="AudioOn" type="Button" parent="SettingsMenuScreen" unique_id=682501869]
 layout_mode = 0
-offset_left = 190.0
-offset_top = 88.0
-offset_right = 238.0
-offset_bottom = 136.0
+offset_left = 136.0
+offset_top = 126.0
+offset_right = 184.0
+offset_bottom = 174.0
 theme_override_fonts/font = ExtResource("2_xcxe7")
 text = "On"
 
 [node name="AudioOff" type="Button" parent="SettingsMenuScreen" unique_id=1190458847]
 layout_mode = 0
-offset_left = 190.0
-offset_top = 154.0
-offset_right = 238.0
-offset_bottom = 202.0
+offset_left = 136.0
+offset_top = 192.0
+offset_right = 184.0
+offset_bottom = 240.0
 theme_override_fonts/font = ExtResource("2_xcxe7")
 text = "Off"
 
 [node name="ControlsText" type="Label" parent="SettingsMenuScreen" unique_id=1815651961]
 layout_mode = 0
-offset_left = 598.0
+offset_left = 428.0
 offset_top = 117.0
-offset_right = 665.0
+offset_right = 521.0
 offset_bottom = 151.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
@@ -113,10 +128,10 @@ text = "Controls"
 
 [node name="ControlsList" type="Label" parent="SettingsMenuScreen" unique_id=965646187]
 layout_mode = 0
-offset_left = 715.0
+offset_left = 545.0
 offset_top = 117.0
-offset_right = 813.0
-offset_bottom = 151.0
+offset_right = 666.0
+offset_bottom = 338.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
@@ -130,10 +145,10 @@ Menu UI"
 
 [node name="ControlsList2" type="Label" parent="SettingsMenuScreen" unique_id=1120619773]
 layout_mode = 0
-offset_left = 866.0
+offset_left = 696.0
 offset_top = 117.0
-offset_right = 973.0
-offset_bottom = 225.0
+offset_right = 813.0
+offset_bottom = 338.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
