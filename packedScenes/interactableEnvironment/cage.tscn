@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b437l2q36yuqy"]
+
+[ext_resource type="Texture2D" uid="uid://bp2pc681pm4ow" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Cage.png" id="1_71p8k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4v6l2"]
+size = Vector2(255, 199)
+
+[node name="Cage" type="StaticBody2D" unique_id=774649428 groups=["CAGE"]]
+scale = Vector2(0.3, 0.3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=883296601]
+position = Vector2(-35.5, -23.5)
+shape = SubResource("RectangleShape2D_4v6l2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1327145764]
+texture = ExtResource("1_71p8k")
