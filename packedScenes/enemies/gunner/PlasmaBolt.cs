@@ -33,7 +33,7 @@ public partial class PlasmaBolt : Area2D
     private void OnBodyEntered(Node2D body)
     {
         // Don't hit other enemies
-        if (body.IsInGroup("enemy"))
+        if (body.IsInGroup("enemy") || body.IsInGroup("Platform"))
             return;
 
         if (body is Player player)
