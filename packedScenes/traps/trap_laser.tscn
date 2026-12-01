@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://tt2im3rffgt4" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_deactivate/tile005.png" id="16_uudhn"]
 [ext_resource type="Texture2D" uid="uid://dqdn050hbp0bk" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_deactivate/tile006.png" id="17_l010l"]
 [ext_resource type="Texture2D" uid="uid://dkmb1il0lhwjb" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_activate/tile002.png" id="21_sh8i5"]
+[ext_resource type="AudioStream" uid="uid://cu5bs6yoes4ne" path="res://audio/sound effects/Traps/Laser Trap/LaserTrapActivate2.wav" id="22_6uyk4"]
 [ext_resource type="Texture2D" uid="uid://dnwu4vydfcsk1" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_activate/tile003.png" id="22_ltkjd"]
 [ext_resource type="Texture2D" uid="uid://c6jjkgpuillot" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_activate/tile004.png" id="23_r5fb8"]
 [ext_resource type="Texture2D" uid="uid://camttqq5vlrg5" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_activate/tile005.png" id="24_m6r55"]
@@ -122,3 +123,10 @@ position = Vector2(-1.0000002, 0)
 shape = SubResource("RectangleShape2D_cdhau")
 
 [node name="Timer" type="Timer" parent="." unique_id=1473718566]
+
+[node name="LaserTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=185992213]
+stream = ExtResource("22_6uyk4")
+volume_db = -4.876
+pitch_scale = 0.81
+
+[node name="SpikeTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=598295271]

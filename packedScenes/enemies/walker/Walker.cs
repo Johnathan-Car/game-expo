@@ -3,8 +3,6 @@ using Godot;
 
 public partial class Walker : CharacterBody2D
 {
-    private AudioStreamPlayer _walkingSoundEffect;
-
     private enum WalkerState
     {
         Patrol,
@@ -33,6 +31,10 @@ public partial class Walker : CharacterBody2D
     private Vector2 patrolPositionB;
     private Vector2 currentPatrolTarget;
 
+    [Export] public Node2D Player;
+    [Export] public float AudioRange = 400.0f;
+    private AudioStreamPlayer2D _enemyWalkingSoundEffect;
+
     public override void _Ready()
     {
         base._Ready();
@@ -48,7 +50,7 @@ public partial class Walker : CharacterBody2D
         floorChecker = GetNode<RayCast2D>("FloorChecker");
         detection = GetNode<RayCast2D>("Detection");
 
-        _walkingSoundEffect = GetNode<AudioStreamPlayer>("WalkingSoundEffect");
+        _enemyWalkingSoundEffect = GetNode<AudioStreamPlayer2D>("EnemyWalkingSoundEffect");
 
         // Ignore other enemies
         foreach (Node enemy in GetTree().GetNodesInGroup("enemy"))
@@ -94,6 +96,21 @@ public partial class Walker : CharacterBody2D
 
         if (!IsOnFloor())
             Velocity += GetGravity() * (float)delta;
+
+        // For Walking Sound
+        float playerDistance = GlobalPosition.DistanceTo(Player.GlobalPosition);
+
+        if (playerDistance <= AudioRange)
+        {
+            if(!_enemyWalkingSoundEffect.Playing)
+            {
+                _enemyWalkingSoundEffect.Play();
+            }
+        }
+        else
+        {
+            _enemyWalkingSoundEffect.Stop();
+        }
 
         // Update chase cooldown
         if (chaseCooldownTimer > 0)

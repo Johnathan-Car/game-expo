@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c46ry6bvumddo" path="res://GameExpo Files/Assets/Walker/Enemy1spritesheet.png" id="2_vivpg"]
 [ext_resource type="Texture2D" uid="uid://ds6kmyj4iyxt6" path="res://GameExpo Files/Assets/Walker/weapon spritesheet.png" id="3_jx0e2"]
 [ext_resource type="AudioStream" uid="uid://d3drxb3r12h25" path="res://audio/sound effects/Enemies/Gunner/LaserGunShot.wav" id="5_6ij58"]
+[ext_resource type="AudioStream" uid="uid://ckgjfdj77wqvj" path="res://audio/sound effects/Enemies/Gunner/GunnerWalking.mp3" id="6_8dydc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6ij58"]
 atlas = ExtResource("3_jx0e2")
@@ -158,6 +159,12 @@ shape = SubResource("CircleShape2D_cwsd6")
 
 [node name="LaserGunSoundEffect" type="AudioStreamPlayer" parent="." unique_id=38324126]
 stream = ExtResource("5_6ij58")
-volume_db = -0.853
+volume_db = -3.353
+
+[node name="GunnerWalkingSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1486916565]
+stream = ExtResource("6_8dydc")
+volume_db = -2.708
+pitch_scale = 0.76
+attenuation = 0.70710677
 
 [connection signal="body_entered" from="ContactArea" to="." method="collisionHandler"]

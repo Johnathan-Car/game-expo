@@ -46,6 +46,9 @@ public partial class Gunner : CharacterBody2D
     private Vector2 currentPatrolTarget;
     private AudioStreamPlayer _laserGunSoundEffect;
 
+    [Export] public Node2D Player;
+    [Export] public float AudioRange = 400.0f;
+    private AudioStreamPlayer2D _gunnerWalkingSoundEffect;
 
     public override void _Ready()
     {
@@ -59,6 +62,7 @@ public partial class Gunner : CharacterBody2D
         weapon.AnimationFinished += OnWeaponAnimationFinished;
 
         _laserGunSoundEffect = GetNode<AudioStreamPlayer>("LaserGunSoundEffect");
+        _gunnerWalkingSoundEffect = GetNode<AudioStreamPlayer2D>("GunnerWalkingSoundEffect");
 
         // Player reference
         player = GetTree().GetFirstNodeInGroup("player") as Player;
@@ -124,6 +128,21 @@ public partial class Gunner : CharacterBody2D
         // Gravity
         if (!IsOnFloor())
             Velocity += GetGravity() * (float)delta;
+
+        // For Walking Sound
+        float playerDistance = GlobalPosition.DistanceTo(Player.GlobalPosition);
+
+        if (playerDistance <= AudioRange)
+        {
+            if(!_gunnerWalkingSoundEffect.Playing)
+            {
+                _gunnerWalkingSoundEffect.Play();
+            }
+        }
+        else
+        {
+            _gunnerWalkingSoundEffect.Stop();
+        }
 
         // Fire cooldown
         if (fireCooldownTimer > 0)

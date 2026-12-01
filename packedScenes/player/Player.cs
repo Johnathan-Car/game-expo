@@ -38,7 +38,7 @@ public partial class Player : CharacterBody2D
     private AudioStreamPlayer _deathSoundEffect;
     private AudioStreamPlayer _KeyCardCollectedSoundEffect;
     private AudioStreamPlayer _StarCollectedSoundEffect;
-
+    private AudioStreamPlayer _MovingSoundEffect;
     
     public override void _Ready()
     {
@@ -51,7 +51,7 @@ public partial class Player : CharacterBody2D
         _deathSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
         _KeyCardCollectedSoundEffect = GetNode<AudioStreamPlayer>("KeyCardCollectedSoundEffect");
         _StarCollectedSoundEffect = GetNode<AudioStreamPlayer>("StarCollectedSoundEffect");
-
+        _MovingSoundEffect = GetNode<AudioStreamPlayer>("MovingSoundEffect");
     }
 
     public override void _PhysicsProcess(double delta)
@@ -112,6 +112,19 @@ public partial class Player : CharacterBody2D
                 "up", "down"
             );
 
+            if (Input.IsActionPressed("left") || Input.IsActionPressed("right"))
+            {
+                if (!_MovingSoundEffect.Playing)
+                {
+                    _MovingSoundEffect.Play();
+                }
+            }
+            else
+            {
+                _MovingSoundEffect.Stop();
+            }
+            
+            
             // Death float timer
             if (_deathFloatMode)
             {

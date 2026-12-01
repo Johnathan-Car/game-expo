@@ -82,17 +82,20 @@ position = Vector2(135, 573)
 [node name="spawnMarker" parent="." unique_id=284729761 instance=ExtResource("12_qvqi0")]
 position = Vector2(2088, 576)
 
-[node name="Trap_Spike" parent="." unique_id=716427772 instance=ExtResource("13_ophcd")]
+[node name="Trap_Spike" parent="." unique_id=716427772 node_paths=PackedStringArray("Player") instance=ExtResource("13_ophcd")]
 position = Vector2(827, 593)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="Trap_Spike2" parent="." unique_id=1255772365 instance=ExtResource("13_ophcd")]
+[node name="Trap_Spike2" parent="." unique_id=1255772365 node_paths=PackedStringArray("Player") instance=ExtResource("13_ophcd")]
 position = Vector2(779, 593)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="Trap_Spike3" parent="." unique_id=1646535893 instance=ExtResource("13_ophcd")]
+[node name="Trap_Spike3" parent="." unique_id=1646535893 node_paths=PackedStringArray("Player") instance=ExtResource("13_ophcd")]
 position = Vector2(731, 593)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
 [node name="PressurePlate" parent="." unique_id=262588588 instance=ExtResource("14_qvqi0")]
 position = Vector2(135, 576)
@@ -103,8 +106,9 @@ scale = Vector2(0.2, 0.2)
 _pressurePlate = NodePath("../PressurePlate")
 IsOpen = true
 
-[node name="walker" parent="." unique_id=1343989843 instance=ExtResource("15_ophcd")]
+[node name="walker" parent="." unique_id=1343989843 node_paths=PackedStringArray("Player") instance=ExtResource("15_ophcd")]
 position = Vector2(1267, 565)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker" unique_id=1510632013]
 position = Vector2(-23.333334, 0)

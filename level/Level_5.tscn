@@ -265,39 +265,49 @@ LevelId = 5
 [node name="KeyCard" parent="." unique_id=493158505 groups=["KEYCARD"] instance=ExtResource("22_qicwp")]
 position = Vector2(147, -1637)
 
-[node name="Trap_Laser" parent="." unique_id=96654910 instance=ExtResource("22_e6xlv")]
+[node name="Trap_Laser" parent="." unique_id=96654910 node_paths=PackedStringArray("Player") instance=ExtResource("22_e6xlv")]
 position = Vector2(1402, 241)
+Player = NodePath("../Player")
 
-[node name="Trap_Laser2" parent="." unique_id=758966253 instance=ExtResource("22_e6xlv")]
+[node name="Trap_Laser2" parent="." unique_id=758966253 node_paths=PackedStringArray("Player") instance=ExtResource("22_e6xlv")]
 position = Vector2(1185, 241)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="Trap_Laser3" parent="." unique_id=490357143 instance=ExtResource("22_e6xlv")]
+[node name="Trap_Laser3" parent="." unique_id=490357143 node_paths=PackedStringArray("Player") instance=ExtResource("22_e6xlv")]
 position = Vector2(970, 241)
+Player = NodePath("../Player")
 
-[node name="Trap_Spike" parent="." unique_id=716427772 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike" parent="." unique_id=716427772 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(1234, 272)
+Player = NodePath("../Player")
 
-[node name="Trap_Spike5" parent="." unique_id=2131680864 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike5" parent="." unique_id=2131680864 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(1455, 272)
+Player = NodePath("../Player")
 
-[node name="Trap_Spike2" parent="." unique_id=457562478 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike2" parent="." unique_id=457562478 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(1338, 272)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="Trap_Spike3" parent="." unique_id=1067552039 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike3" parent="." unique_id=1067552039 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(1023, 272)
+Player = NodePath("../Player")
 
-[node name="Trap_Spike4" parent="." unique_id=366316216 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike4" parent="." unique_id=366316216 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(1128, 272)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="Trap_Spike6" parent="." unique_id=2077718155 instance=ExtResource("22_jyct5")]
+[node name="Trap_Spike6" parent="." unique_id=2077718155 node_paths=PackedStringArray("Player") instance=ExtResource("22_jyct5")]
 position = Vector2(912, 272)
 TimerOffset = 0.0
+Player = NodePath("../Player")
 
-[node name="walker" parent="." unique_id=1343989843 instance=ExtResource("21_jyct5")]
+[node name="walker" parent="." unique_id=1343989843 node_paths=PackedStringArray("Player") instance=ExtResource("21_jyct5")]
 position = Vector2(883, -69)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker" unique_id=473764295]
 position = Vector2(-32, 0)
@@ -305,8 +315,9 @@ position = Vector2(-32, 0)
 [node name="PatrolPointB" type="Marker2D" parent="walker" unique_id=700276796]
 position = Vector2(406.66666, 0)
 
-[node name="walker3" parent="." unique_id=104008622 instance=ExtResource("21_jyct5")]
+[node name="walker3" parent="." unique_id=104008622 node_paths=PackedStringArray("Player") instance=ExtResource("21_jyct5")]
 position = Vector2(1451, -69)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker3" unique_id=782383731]
 position = Vector2(-410.6667, 0)
@@ -314,8 +325,9 @@ position = Vector2(-410.6667, 0)
 [node name="PatrolPointB" type="Marker2D" parent="walker3" unique_id=1872602769]
 position = Vector2(27.99999, 0)
 
-[node name="walker4" parent="." unique_id=535647216 instance=ExtResource("21_jyct5")]
+[node name="walker4" parent="." unique_id=535647216 node_paths=PackedStringArray("Player") instance=ExtResource("21_jyct5")]
 position = Vector2(1177, -718)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker4" unique_id=1422644290]
 position = Vector2(-50.666687, 0)
@@ -323,8 +335,9 @@ position = Vector2(-50.666687, 0)
 [node name="PatrolPointB" type="Marker2D" parent="walker4" unique_id=341805360]
 position = Vector2(31.99999, 0)
 
-[node name="gunner" parent="." unique_id=1906667883 instance=ExtResource("22_c5uoa")]
+[node name="gunner" parent="." unique_id=1906667883 node_paths=PackedStringArray("Player") instance=ExtResource("22_c5uoa")]
 position = Vector2(968.00006, -806)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner" unique_id=494463617]
 position = Vector2(-18.000046, 0)
@@ -332,8 +345,9 @@ position = Vector2(-18.000046, 0)
 [node name="PatrolPointB" type="Marker2D" parent="gunner" unique_id=1489805368]
 position = Vector2(9.333267, 0)
 
-[node name="gunner2" parent="." unique_id=1779969872 instance=ExtResource("22_c5uoa")]
+[node name="gunner2" parent="." unique_id=1779969872 node_paths=PackedStringArray("Player") instance=ExtResource("22_c5uoa")]
 position = Vector2(968, -1061)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner2" unique_id=1142805668]
 position = Vector2(-18.000046, 0)
@@ -341,8 +355,9 @@ position = Vector2(-18.000046, 0)
 [node name="PatrolPointB" type="Marker2D" parent="gunner2" unique_id=1346985245]
 position = Vector2(9.333267, 0)
 
-[node name="gunner3" parent="." unique_id=1032569378 instance=ExtResource("22_c5uoa")]
+[node name="gunner3" parent="." unique_id=1032569378 node_paths=PackedStringArray("Player") instance=ExtResource("22_c5uoa")]
 position = Vector2(1353, -938.00006)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner3" unique_id=548434814]
 position = Vector2(-18.000046, 0)
@@ -350,8 +365,9 @@ position = Vector2(-18.000046, 0)
 [node name="PatrolPointB" type="Marker2D" parent="gunner3" unique_id=1764366295]
 position = Vector2(9.333267, 0)
 
-[node name="gunner4" parent="." unique_id=813783963 instance=ExtResource("22_c5uoa")]
+[node name="gunner4" parent="." unique_id=813783963 node_paths=PackedStringArray("Player") instance=ExtResource("22_c5uoa")]
 position = Vector2(44, -1706)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner4" unique_id=2038882059]
 position = Vector2(-18.000046, 0)

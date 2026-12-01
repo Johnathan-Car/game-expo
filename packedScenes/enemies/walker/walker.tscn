@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c46ry6bvumddo" path="res://GameExpo Files/Assets/Walker/Enemy1spritesheet.png" id="1_psd60"]
 [ext_resource type="Script" uid="uid://htcoesta6ac1" path="res://packedScenes/enemies/walker/Walker.cs" id="1_uviej"]
-[ext_resource type="AudioStream" uid="uid://bf778bldijm5d" path="res://audio/sound effects/Enemies/freesound_community-robot-step-39326.mp3" id="3_0somn"]
+[ext_resource type="AudioStream" uid="uid://bf778bldijm5d" path="res://audio/sound effects/Enemies/Walker/EnemyWalking.mp3" id="3_0somn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uviej"]
 atlas = ExtResource("1_psd60")
@@ -101,9 +101,8 @@ target_position = Vector2(0, 25.333334)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ContactArea" unique_id=514953480]
 shape = SubResource("CircleShape2D_cwsd6")
 
-[node name="WalkingSoundEffect" type="AudioStreamPlayer" parent="." unique_id=425147907]
+[node name="EnemyWalkingSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1836664611]
 stream = ExtResource("3_0somn")
-volume_db = -2.281
-parameters/looping = true
+volume_db = -2.167
 
 [connection signal="body_entered" from="ContactArea" to="." method="collisionHandler"]

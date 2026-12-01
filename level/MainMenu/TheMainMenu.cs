@@ -39,13 +39,13 @@ public partial class TheMainMenu : Control
 
 	public void AudioOnButtonPressed()
 	{
-		GD.Print("The AudioOn button was pressed.");
-
+		GD.Print("The Audio On button was pressed.");
+		AudioServer.SetBusMute(AudioServer.GetBusIndex("Master"), false);
 	}
 	public void AudioOffButtonPressed()
 	{
-		GD.Print("The AudioOff button was pressed.");
-
+		GD.Print("The Audio Off button was pressed.");
+		AudioServer.SetBusMute(AudioServer.GetBusIndex("Master"), true);
 	}
 
 }

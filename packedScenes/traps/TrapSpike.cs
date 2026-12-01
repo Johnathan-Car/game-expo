@@ -11,12 +11,19 @@ public partial class TrapSpike : StaticBody2D
 	private bool _isSwitching = false;
 	private CollisionShape2D _collision;
 
+    [Export] public Node2D Player;
+    [Export] public float AudioRange = 300.0f;
+    private AudioStreamPlayer2D _spikeTrapSoundEffect;
+	private AudioStreamPlayer2D _laserTrapSoundEffect;
+
 	public override async void _Ready()
 	{
 		_animation = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
 		_timer = GetNode<Timer>("Timer");
 		_collision = GetNode<CollisionShape2D>("CollisionShape2D");
 
+        _spikeTrapSoundEffect = GetNode<AudioStreamPlayer2D>("SpikeTrapSoundEffect");
+        _laserTrapSoundEffect = GetNode<AudioStreamPlayer2D>("LaserTrapSoundEffect");
 
 		_timer.WaitTime = 3.0;
 		_timer.Timeout += OnTimerTimeout;
@@ -31,6 +38,26 @@ public partial class TrapSpike : StaticBody2D
         {
             _animation.Play(animationName);
         }
+		float distance = GlobalPosition.DistanceTo(Player.GlobalPosition);
+
+		if (distance <= AudioRange)
+		{
+			if (!_spikeTrapSoundEffect.Playing)
+			{
+				_spikeTrapSoundEffect.Play();
+			}
+
+			if (!_laserTrapSoundEffect.Playing)
+			{
+				_laserTrapSoundEffect.Play();
+			}
+
+		}
+		else
+		{
+			//_spikeTrapSoundEffect.Stop();
+			_laserTrapSoundEffect.Stop();
+		}
     }
 
 	public async void OnTimerTimeout()

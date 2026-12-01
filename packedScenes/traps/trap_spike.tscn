@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://dkmpa8bb56p7m" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_spikes_activate/tile007.png" id="18_d7qki"]
 [ext_resource type="Texture2D" uid="uid://pe8bcjioo3te" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_spikes_deactivate/tile006.png" id="18_sah1s"]
 [ext_resource type="Texture2D" uid="uid://deyx80t2k6v4d" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_spikes_deactivate/tile007.png" id="19_gf1xn"]
+[ext_resource type="AudioStream" uid="uid://b70ngxnrnnj1" path="res://audio/sound effects/Traps/Spike Trap/SpikeTrapActivate.wav" id="25_wlnge"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nvox3"]
 animations = [{
@@ -139,3 +140,12 @@ shape = SubResource("RectangleShape2D_rnxko")
 
 [node name="Timer" type="Timer" parent="." unique_id=767655612]
 autostart = true
+
+[node name="SpikeTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1437707132]
+stream = ExtResource("25_wlnge")
+volume_db = -5.958
+pitch_scale = 0.67
+
+[node name="LaserTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1626705853]
+volume_db = -1.625
+pitch_scale = 0.81

@@ -88,17 +88,20 @@ position = Vector2(1048, 502)
 position = Vector2(1939, 376)
 LevelId = 2
 
-[node name="Trap_Laser" parent="." unique_id=96654910 instance=ExtResource("14_mbl8p")]
+[node name="Trap_Laser" parent="." unique_id=96654910 node_paths=PackedStringArray("Player") instance=ExtResource("14_mbl8p")]
 position = Vector2(1330, 370)
+Player = NodePath("../Player")
 
-[node name="Trap_Laser2" parent="." unique_id=118289604 instance=ExtResource("14_mbl8p")]
+[node name="Trap_Laser2" parent="." unique_id=118289604 node_paths=PackedStringArray("Player") instance=ExtResource("14_mbl8p")]
 position = Vector2(440, 560)
+Player = NodePath("../Player")
 
 [node name="flyer" parent="." unique_id=34506200 instance=ExtResource("14_bpkg2")]
 position = Vector2(1088, 323)
 
-[node name="walker" parent="." unique_id=1343989843 instance=ExtResource("14_ghxyr")]
+[node name="walker" parent="." unique_id=1343989843 node_paths=PackedStringArray("Player") instance=ExtResource("14_ghxyr")]
 position = Vector2(1287, 568)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker" unique_id=1003398449]
 position = Vector2(-1.333334, 0)
@@ -106,8 +109,9 @@ position = Vector2(-1.333334, 0)
 [node name="PatrolPointB" type="Marker2D" parent="walker" unique_id=1310093552]
 position = Vector2(364, 0)
 
-[node name="walker2" parent="." unique_id=1952123300 instance=ExtResource("14_ghxyr")]
+[node name="walker2" parent="." unique_id=1952123300 node_paths=PackedStringArray("Player") instance=ExtResource("14_ghxyr")]
 position = Vector2(1830, 569)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker2" unique_id=1259915695]
 position = Vector2(-335.33334, 0)

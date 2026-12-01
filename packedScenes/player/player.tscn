@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://840v7to55nf4" path="res://audio/sound effects/Player/Death/Death.wav" id="4_h8tks"]
 [ext_resource type="AudioStream" uid="uid://bd0h4bc1x816j" path="res://audio/sound effects/Items/KeyCardCollected.wav" id="5_b114v"]
 [ext_resource type="AudioStream" uid="uid://due5kvims63lm" path="res://audio/sound effects/Items/StarCollected.wav" id="6_e0gcj"]
+[ext_resource type="AudioStream" uid="uid://c32dn8us8ymka" path="res://audio/sound effects/Player/Moving/Moving.wav" id="7_syll5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v0kym"]
 atlas = ExtResource("1_ejud0")
@@ -209,3 +210,7 @@ volume_db = -13.16
 [node name="StarCollectedSoundEffect" type="AudioStreamPlayer" parent="." unique_id=87691465]
 stream = ExtResource("6_e0gcj")
 volume_db = -11.456
+
+[node name="MovingSoundEffect" type="AudioStreamPlayer" parent="." unique_id=575017101]
+stream = ExtResource("7_syll5")
+volume_db = 2.983

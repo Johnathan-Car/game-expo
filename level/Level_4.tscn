@@ -182,14 +182,17 @@ position = Vector2(641, -4)
 position = Vector2(2269, -37)
 LevelId = 4
 
-[node name="Trap_Spike" parent="." unique_id=716427772 instance=ExtResource("15_506ao")]
+[node name="Trap_Spike" parent="." unique_id=716427772 node_paths=PackedStringArray("Player") instance=ExtResource("15_506ao")]
 position = Vector2(612, 16)
+Player = NodePath("../Player")
 
-[node name="Trap_Spike2" parent="." unique_id=786587401 instance=ExtResource("15_506ao")]
+[node name="Trap_Spike2" parent="." unique_id=786587401 node_paths=PackedStringArray("Player") instance=ExtResource("15_506ao")]
 position = Vector2(660, 16)
+Player = NodePath("../Player")
 
-[node name="walker" parent="." unique_id=1343989843 instance=ExtResource("15_wcti0")]
+[node name="walker" parent="." unique_id=1343989843 node_paths=PackedStringArray("Player") instance=ExtResource("15_wcti0")]
 position = Vector2(1508, 569)
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker" unique_id=1152323965]
 position = Vector2(-56, 4.6666565)
@@ -199,9 +202,10 @@ scale = Vector2(0.6666667, 0.6666667)
 position = Vector2(121.77783, 4.6666565)
 scale = Vector2(0.6666667, 0.6666667)
 
-[node name="gunner2" parent="." unique_id=523763072 instance=ExtResource("16_wcti0")]
+[node name="gunner2" parent="." unique_id=523763072 node_paths=PackedStringArray("Player") instance=ExtResource("16_wcti0")]
 position = Vector2(1444, 250.00002)
 PatrolSpeed = 35.0
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner2" unique_id=573126209]
 position = Vector2(-32.666706, 0)
@@ -209,9 +213,10 @@ position = Vector2(-32.666706, 0)
 [node name="PatrolPointB" type="Marker2D" parent="gunner2" unique_id=2087000683]
 position = Vector2(24.666676, 0)
 
-[node name="gunner3" parent="." unique_id=1348843671 instance=ExtResource("16_wcti0")]
+[node name="gunner3" parent="." unique_id=1348843671 node_paths=PackedStringArray("Player") instance=ExtResource("16_wcti0")]
 position = Vector2(1749, -104)
 PatrolSpeed = 35.0
+Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="gunner3" unique_id=2108747642]
 position = Vector2(-32.666706, 0)
