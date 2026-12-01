@@ -30,7 +30,26 @@ public partial class LevelController : Node2D
 
         levelFinished = true;
 
-        // Record completion and time in the static GameManager
+        // Record completion and time in the  GameManager
+        GameManager.CompleteLevel(LevelId, elapsedTime);
+        if (star)
+        {
+            GameManager.CollectLevelStar(LevelId);
+        }
+
+        // Return to lobby
+        GetTree().ChangeSceneToFile("res://level/Lobby.tscn");
+    }
+
+    public void FinishFinalLevel(bool star)
+    {
+        //IF needed final level destination
+        if(levelFinished)
+            return;
+
+        levelFinished = true;
+
+        // Record completion and time in the  GameManager
         GameManager.CompleteLevel(LevelId, elapsedTime);
         if (star)
         {
