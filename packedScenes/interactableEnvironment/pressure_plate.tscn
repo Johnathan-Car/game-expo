@@ -19,6 +19,7 @@ position = Vector2(0, 13)
 shape = SubResource("RectangleShape2D_4v6l2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=217871892]
+texture_filter = 1
 texture = ExtResource("1_iur0m")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1301702357]

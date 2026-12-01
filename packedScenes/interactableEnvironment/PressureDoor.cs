@@ -17,11 +17,16 @@ public partial class PressureDoor : StaticBody2D
 		_pressurePlate.PlateDeactivated += CloseDoor;
 		_doorSoundEffect = GetNode<AudioStreamPlayer>("DoorSoundEffect");
 
-		_collision.SetDeferred("disabled", IsOpen);
+		if (IsOpen)
+		{
+			OpenDoor();
+		}
 	}
 	public void OpenDoor()
 	{
 		GD.Print("Door Opening!");
+		if (_sprite.Animation != "open")
+			_sprite.Play("open");
 		_doorSoundEffect.Play();
 		_sprite.Play("open");
 		_collision.SetDeferred("disabled", true);
@@ -30,6 +35,9 @@ public partial class PressureDoor : StaticBody2D
 	public void CloseDoor()
 	{
 		GD.Print("Door Closing!");
-		_collision.SetDeferred("disabled", false);
+        if (_sprite.Animation != "default")
+            _sprite.Play("default");
+        _doorSoundEffect.Play();
+        _collision.SetDeferred("disabled", false);
 	}
 }
