@@ -69,7 +69,7 @@ animations = [{
 size = Vector2(38.666668, 26.666668)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cwsd6"]
-radius = 26.666668
+radius = 22.67647
 
 [node name="walker" type="CharacterBody2D" unique_id=1343989843 groups=["enemy"]]
 scale = Vector2(1.5, 1.5)
@@ -89,7 +89,7 @@ shape = SubResource("RectangleShape2D_sp377")
 
 [node name="Detection" type="RayCast2D" parent="." unique_id=1738709828]
 position = Vector2(0, 7.3333335)
-target_position = Vector2(179.33334, 0)
+target_position = Vector2(150, 0)
 
 [node name="FloorChecker" type="RayCast2D" parent="." unique_id=1765715674]
 position = Vector2(24.666668, 0)
