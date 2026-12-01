@@ -375,3 +375,4 @@ position = Vector2(863, 585)
 stream = ExtResource("24_jyct5")
 volume_db = -0.456
 autoplay = true
+parameters/looping = true

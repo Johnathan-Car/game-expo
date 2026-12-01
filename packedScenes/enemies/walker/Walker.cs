@@ -3,6 +3,8 @@ using Godot;
 
 public partial class Walker : CharacterBody2D
 {
+    private AudioStreamPlayer _walkingSoundEffect;
+
     private enum WalkerState
     {
         Patrol,
@@ -45,6 +47,8 @@ public partial class Walker : CharacterBody2D
         sprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
         floorChecker = GetNode<RayCast2D>("FloorChecker");
         detection = GetNode<RayCast2D>("Detection");
+
+        _walkingSoundEffect = GetNode<AudioStreamPlayer>("WalkingSoundEffect");
 
         // Ignore other enemies
         foreach (Node enemy in GetTree().GetNodesInGroup("enemy"))
@@ -225,6 +229,7 @@ public partial class Walker : CharacterBody2D
     {
         if (sprite.Animation != animation || !sprite.IsPlaying())
             sprite.Play(animation);
+            //_walkingSoundEffect.Play();
     }
 
     private void ReturnToPatrol()

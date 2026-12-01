@@ -277,3 +277,4 @@ metadata/_edit_use_anchors_ = true
 stream = ExtResource("20_hriet")
 volume_db = -0.456
 autoplay = true
+parameters/looping = true

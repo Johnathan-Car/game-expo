@@ -11,6 +11,7 @@ public partial class LobbyDoor : Area2D
 
     private bool _playerNearby = false;
     private bool _isUnlocked = false;
+    private AudioStreamPlayer _doorReadySoundEffect;
 
     public override void _Ready()
     {
@@ -18,6 +19,8 @@ public partial class LobbyDoor : Area2D
         _prompt = GetNode<Label>("Prompt");
 
         _prompt.Visible = false;
+
+        _doorReadySoundEffect = GetNode<AudioStreamPlayer>("DoorReadySoundEffect");
 
         BodyEntered += OnBodyEntered;
         BodyExited += OnBodyExited;
@@ -57,7 +60,10 @@ public partial class LobbyDoor : Area2D
         {
             // Door open when player is nearby, otherwise unlocked idle frames
             if (_playerNearby)
+            {
+                _doorReadySoundEffect.Play();
                 _animatedSprite.Play("open");
+            }
             else
                 _animatedSprite.Play("unlock");
         }
@@ -73,7 +79,6 @@ public partial class LobbyDoor : Area2D
     {
         if (!body.IsInGroup("player"))
             return;
-
         _playerNearby = true;
         UpdateDoorState();
     }

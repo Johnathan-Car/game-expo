@@ -16,6 +16,8 @@ public partial class LevelDoor : Area2D
     private bool _canUnlock = false;
     private string _currentAnimation = "";
 
+    private AudioStreamPlayer _doorReadySoundEffect;
+
     public override void _Ready()
     {
         _animatedSprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
@@ -24,6 +26,8 @@ public partial class LevelDoor : Area2D
         _prompt.Visible = false;
 
         _player = GetTree().GetFirstNodeInGroup("player") as Player;
+
+        _doorReadySoundEffect = GetNode<AudioStreamPlayer>("DoorReadySoundEffect");
 
         BodyEntered += OnBodyEntered;
         BodyExited += OnBodyExited;
@@ -123,6 +127,7 @@ public partial class LevelDoor : Area2D
         else
         {
             _prompt.Text = "Press Enter";
+            _doorReadySoundEffect.Play();
             _prompt.Visible = true;
         }
     }

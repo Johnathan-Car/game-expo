@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://buecs3g202pgy" path="res://GameExpo Files/Assets/Flyer/FlyingEnemyspritesheet.png" id="1_tkil4"]
 [ext_resource type="Texture2D" uid="uid://oc3p8h7p4oxd" path="res://GameExpo Files/Assets/Flyer/Explosion1ReallyBig.png" id="3_q7jkr"]
 [ext_resource type="Texture2D" uid="uid://bnevrmgtsry82" path="res://GameExpo Files/Assets/Flyer/Explosion1Big.png" id="3_qvv8c"]
+[ext_resource type="AudioStream" uid="uid://lg54uuxptnpm" path="res://audio/sound effects/Enemies/Flyer/FlyerExplosion.wav" id="5_3o8fa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3o8fa"]
 atlas = ExtResource("1_tkil4")
@@ -184,3 +185,7 @@ debug_color = Color(0.7912617, 0.3084795, 0.75273734, 0.41960785)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2137824176]
 shape = SubResource("CircleShape2D_ah80h")
+
+[node name="ExplosionSoundEffect" type="AudioStreamPlayer" parent="." unique_id=293673705]
+stream = ExtResource("5_3o8fa")
+volume_db = -1.279

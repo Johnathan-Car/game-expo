@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://d2yrqm5n71j7p" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-6.png" id="8_1eltv"]
 [ext_resource type="Texture2D" uid="uid://y3n6tcpipp4m" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-7.png" id="9_0btc3"]
 [ext_resource type="Texture2D" uid="uid://bcb5dmqple7r0" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-8.png" id="10_b7v0r"]
+[ext_resource type="AudioStream" uid="uid://cckcl7v14muar" path="res://audio/sound effects/Environmental Objects/Door/universfield-opening-metal-door-199581.mp3" id="11_mm58i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_daf6h"]
 size = Vector2(50.000008, 480.00012)
@@ -99,3 +100,6 @@ sprite_frames = SubResource("SpriteFrames_cwsd6")
 autoplay = "default"
 frame = 7
 frame_progress = 1.0
+
+[node name="DoorSoundEffect" type="AudioStreamPlayer" parent="." unique_id=197806423]
+stream = ExtResource("11_mm58i")
