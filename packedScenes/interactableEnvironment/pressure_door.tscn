@@ -2,15 +2,85 @@
 
 [ext_resource type="Script" uid="uid://uxd3wjxj5s54" path="res://packedScenes/interactableEnvironment/PressureDoor.cs" id="1_50e4d"]
 [ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="1_daf6h"]
+[ext_resource type="Texture2D" uid="uid://dhf72ytu2in32" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-1.png" id="3_6ghkj"]
+[ext_resource type="Texture2D" uid="uid://bogk1yvdaay48" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-2.png" id="4_mm58i"]
+[ext_resource type="Texture2D" uid="uid://d27eu0ytfpljy" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-3.png" id="5_27r8i"]
+[ext_resource type="Texture2D" uid="uid://dbde0cqnfomqg" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-4.png" id="6_27b7e"]
+[ext_resource type="Texture2D" uid="uid://cwq30ffhr1fe4" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-5.png" id="7_f5dcd"]
+[ext_resource type="Texture2D" uid="uid://d2yrqm5n71j7p" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-6.png" id="8_1eltv"]
+[ext_resource type="Texture2D" uid="uid://y3n6tcpipp4m" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-7.png" id="9_0btc3"]
+[ext_resource type="Texture2D" uid="uid://bcb5dmqple7r0" path="res://GameExpo Files/Assets/Doors/pressure door/Unbenanntes_Projekt-8.png" id="10_b7v0r"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_daf6h"]
 size = Vector2(50.000008, 480.00012)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cwsd6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_6ghkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mm58i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_27r8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_27b7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f5dcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1eltv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0btc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b7v0r")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_b7v0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0btc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1eltv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f5dcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_27b7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_27r8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mm58i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6ghkj")
+}],
+"loop": 0,
+"name": &"open",
+"speed": 5.0
+}]
 
 [node name="PressureDoor" type="StaticBody2D" unique_id=597577897]
 scale = Vector2(0.25, 0.25)
 script = ExtResource("1_50e4d")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1198555813]
+visible = false
 texture = ExtResource("1_daf6h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=974417652]
@@ -18,3 +88,14 @@ modulate = Color(0.28627452, 0.7607843, 1, 1)
 position = Vector2(5.960459e-07, 7.915492e-05)
 scale = Vector2(0.9999994, 0.9999994)
 shape = SubResource("RectangleShape2D_daf6h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=66905364]
+modulate = Color(0.45923895, 0.76774335, 0.9152241, 1)
+texture_filter = 1
+position = Vector2(0, 44)
+rotation = 1.5707964
+scale = Vector2(7, 7)
+sprite_frames = SubResource("SpriteFrames_cwsd6")
+autoplay = "default"
+frame = 7
+frame_progress = 1.0

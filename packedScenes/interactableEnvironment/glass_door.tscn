@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bx1ptem1xkhga"]
 
-[ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="1_j35vd"]
+[ext_resource type="Texture2D" uid="uid://bjrx6lh6e1jc1" path="res://GameExpo Files/Assets/Doors/glass_2.png" id="1_j35vd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_smsys"]
-size = Vector2(50, 486)
+size = Vector2(76.92308, 486)
 
 [node name="GlassDoor" type="StaticBody2D" unique_id=1840871100]
 scale = Vector2(0.26, 0.26)
@@ -11,7 +11,8 @@ collision_layer = 2
 collision_mask = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1720957034]
-modulate = Color(0.86268544, 0.3585271, 0.6269212, 1)
+texture_filter = 1
+scale = Vector2(8, 8)
 texture = ExtResource("1_j35vd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1637554190]

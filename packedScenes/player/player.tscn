@@ -175,7 +175,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_psd60"]
-size = Vector2(37.5, 31)
+size = Vector2(37.5, 28)
 
 [node name="Player" type="CharacterBody2D" unique_id=712376501 groups=["player"]]
 collision_layer = 3
@@ -193,5 +193,5 @@ animation = &"idle"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1291639749]
-position = Vector2(-0.75, 5.5)
+position = Vector2(-0.75, 4)
 shape = SubResource("RectangleShape2D_psd60")

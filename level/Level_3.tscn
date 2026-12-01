@@ -201,26 +201,32 @@ position = Vector2(-16.666706, 0)
 position = Vector2(15.33326, 0)
 
 [node name="PressureFloor" parent="." unique_id=597577897 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
-position = Vector2(415.99997, 465.00003)
+position = Vector2(469.99997, 465.00003)
 rotation = 1.5707964
-scale = Vector2(0.4, 0.4)
+scale = Vector2(0.2, 0.2)
+_pressurePlate = NodePath("../Target5")
+
+[node name="PressureFloor2" parent="." unique_id=90833798 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
+position = Vector2(362.00003, 464.99997)
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
 _pressurePlate = NodePath("../Target5")
 
 [node name="Target5" parent="." unique_id=1422826097 instance=ExtResource("17_u41n2")]
 position = Vector2(137, 570.00006)
 
 [node name="PressureDoor" parent="." unique_id=2110170403 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
-position = Vector2(1160, 160)
+position = Vector2(1160, 159)
 scale = Vector2(0.13, 0.13)
 _pressurePlate = NodePath("../Target6")
 
 [node name="PressureDoor2" parent="." unique_id=752615371 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
-position = Vector2(1197, 160)
+position = Vector2(1197, 159)
 scale = Vector2(0.13, 0.13)
 _pressurePlate = NodePath("../Target7")
 
 [node name="PressureDoor3" parent="." unique_id=1747121878 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
-position = Vector2(1235, 160)
+position = Vector2(1235, 159)
 scale = Vector2(0.13, 0.13)
 _pressurePlate = NodePath("../Target8")
 
