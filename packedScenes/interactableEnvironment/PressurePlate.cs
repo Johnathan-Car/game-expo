@@ -18,17 +18,17 @@ public partial class PressurePlate : StaticBody2D
 		_area.AreaEntered += OnAreaEntered;
 		_area.BodyExited += OnBodyExited;
 	}
-	private void OnAreaEntered(Area2D area)
-	{
-		if(area.IsInGroup("BULLET"))
-		{
-			GD.Print("Target activated!");
 
-			EmitSignal(SignalName.PlateActivated);
-		}
-	}
+    protected virtual void OnAreaEntered(Area2D area)
+    {
+        if (area.IsInGroup("BULLET"))
+        {
+            GD.Print("Target activated!");
+            EmitSignal(SignalName.PlateActivated);
+        }
+    }
 
-	private void OnBodyExited(Node2D body)
+    private void OnBodyExited(Node2D body)
 	{
 		if(body.IsInGroup("player"))
 		{

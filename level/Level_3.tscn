@@ -37,7 +37,7 @@ tile_map_data = PackedByteArray("AAACAAIAAAAHAAIAAAACAAEAAAAHAAEAAAACAAMAAAAHAAM
 tile_set = ExtResource("1_4lcfb")
 
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("3_36sxm")]
-position = Vector2(2241, 549)
+position = Vector2(2230, 546)
 
 [node name="Player" parent="." unique_id=712376501 node_paths=PackedStringArray("UI", "SpawnPoint", "Fade") instance=ExtResource("12_sassa")]
 position = Vector2(2196, 584)
@@ -214,7 +214,7 @@ scale = Vector2(0.2, 0.2)
 _pressurePlate = NodePath("../Target5")
 
 [node name="Target5" parent="." unique_id=1422826097 instance=ExtResource("17_u41n2")]
-position = Vector2(137, 570.00006)
+position = Vector2(137.00002, 570.00006)
 
 [node name="PressureDoor" parent="." unique_id=2110170403 node_paths=PackedStringArray("_pressurePlate") instance=ExtResource("16_u41n2")]
 position = Vector2(1160, 159)
