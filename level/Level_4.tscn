@@ -3,7 +3,6 @@
 [ext_resource type="TileSet" uid="uid://b4j73oa34pfkb" path="res://GameExpo Files/Assets/Tilemaps/tileSet2.tres" id="1_ejt80"]
 [ext_resource type="Script" uid="uid://c08lasp24lapt" path="res://autoload/LevelController.cs" id="1_wcti0"]
 [ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="9_ux4pm"]
-[ext_resource type="Texture2D" uid="uid://chogcwlaqf06o" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/Door.png" id="10_st46j"]
 [ext_resource type="PackedScene" uid="uid://cxsb7uo0gxofi" path="res://packedScenes/player/player.tscn" id="12_31dcd"]
 [ext_resource type="PackedScene" uid="uid://wnr07idgeirq" path="res://packedScenes/UI/ui.tscn" id="12_ux4pm"]
 [ext_resource type="PackedScene" uid="uid://iph7heyh7a4r" path="res://packedScenes/platforms/platform.tscn" id="13_31dcd"]
@@ -35,66 +34,61 @@ texture_filter = 1
 tile_map_data = PackedByteArray("AAACAAIAAAAHAAQAAAADAAIAAAAKAAEAAAACAAEAAAAHAAMAAAACAAMAAAAHAAUAAAACAAQAAAAHAAIAAAACAAUAAAAHAAMAAAACAAYAAAAHAAQAAAACAAcAAAAHAAUAAAACAAgAAAAHAAUAAAACAAkAAAAHAAIAAAACAAoAAAAHAAMAAAACAAsAAAAHAAQAAAACAAwAAAAHAAUAAAACAA0AAAAHAAIAAAACAA4AAAAHAAMAAAACAA8AAAAHAAQAAAACABAAAAAHAAUAAAACABEAAAAHAAIAAAACABIAAAAHAAMAAAACABMAAAAHAAQAAAACABQAAAAHAAUAAAADAAEAAAAKAAAAAAADAA0AAAAKAAAAAAADAA4AAAAIAAEAAAADABMAAAALAAAAAAADABQAAAALAAEAAAAEAAEAAAALAAAAAAAEAAIAAAALAAEAAAAEAA0AAAALAAAAAAAEAA4AAAAFAAEAAAAEABMAAAAMAAAAAAAEABQAAAAMAAEAAAAFAAEAAAAMAAAAAAAFAAIAAAAMAAEAAAAFAA0AAAAMAAAAAAAFAA4AAAAFAAEAAAAFABMAAAANAAAAAAAFABQAAAANAAEAAAAGAAEAAAANAAAAAAAGAAIAAAANAAEAAAAGAA0AAAAPAAAAAAAGAA4AAAAJAAEAAAAGABMAAAAOAAAAAAAGABQAAAAOAAEAAAAHAAEAAAAOAAAAAAAHAAIAAAAOAAEAAAAHABMAAAAMAAAAAAAIAAEAAAAPAAAAAAAIAAIAAAAPAAEAAAAIABMAAAAMAAAAAAAIABQAAAAMAAEAAAAJABMAAAANAAAAAAAJABQAAAANAAEAAAAKABMAAAAOAAAAAAAKABQAAAAOAAEAAAALABMAAAANAAAAAAALABQAAAANAAEAAAAMAAEAAAAKAAAAAAAMAAIAAAAKAAEAAAAMABMAAAAOAAAAAAAMABQAAAAOAAEAAAANAAEAAAALAAAAAAANAAIAAAALAAEAAAANABMAAAAMAAAAAAANABQAAAAMAAEAAAAOAAEAAAAMAAAAAAAOAAIAAAAMAAEAAAAOAA8AAAAKAAIAAAAOABAAAAAKAAMAAAAOABMAAAANAAAAAAAOABQAAAANAAEAAAAPAAAAAAAIAAIAAAAPAAEAAAAIAAQAAAAPAAIAAAAIAAQAAAAPABMAAAAOAAAAAAAPABQAAAAOAAEAAAAQAAAAAAAJAAIAAAAQAAEAAAAJAAMAAAAQAAIAAAAJAAQAAAAQABMAAAANAAAAAAAQABQAAAANAAEAAAARAAEAAAANAAAAAAARAAIAAAANAAEAAAASAAEAAAAOAAAAAAASAAIAAAAOAAEAAAATAAEAAAAMAAAAAAATAAIAAAAMAAEAAAAUAAEAAAAOAAAAAAAUAAIAAAAOAAEAAAAVAAEAAAAMAAAAAAAVAAIAAAAMAAEAAAAWAAEAAAAOAAAAAAAWAAIAAAAOAAEAAAAXAAEAAAAOAAAAAAAXAAIAAAAOAAEAAAAYAAEAAAAPAAAAAAAYAAIAAAAPAAEAAAArAAkAAAAKAAAAAAArAAoAAAAKAAMAAAArABMAAAANAAAAAAArABQAAAANAAEAAAAsAAkAAAALAAAAAAAsAAoAAAALAAEAAAAsABMAAAALAAAAAAAsABQAAAALAAEAAAAtAAkAAAAMAAAAAAAtAAoAAAAMAAEAAAAtABMAAAAMAAAAAAAtABQAAAAMAAEAAAAuAAkAAAAPAAAAAAAuAAoAAAALAAMAAAAuABMAAAANAAAAAAAuABQAAAANAAEAAAAvABMAAAALAAAAAAAvABQAAAALAAEAAAAwABMAAAAMAAAAAAAwABQAAAAMAAEAAAAxABMAAAANAAAAAAAxABQAAAANAAEAAAAyABMAAAALAAAAAAAyABQAAAALAAEAAAAzABMAAAAMAAAAAAAzABQAAAAMAAEAAAA0ABMAAAANAAAAAAA0ABQAAAANAAEAAAA1ABMAAAALAAAAAAA1ABQAAAALAAEAAAAHABQAAAAMAAEAAAAPAP7/AAAIAAIAAAAPAP//AAAIAAIAAAAQAP7/AAAJAAIAAAAQAP//AAAJAAIAAAAPAPz/AAAIAAAAAAAPAP3/AAAIAAEAAAAQAPz/AAAJAAAAAAAQAP3/AAAJAAEAAAAPAA8AAAALAAIAAAAPABAAAAALAAMAAAA1AP7/AAAKAAAAAAA1AP//AAAKAAEAAAA2AP7/AAALAAAAAAA2AP//AAALAAEAAAA3AP7/AAAMAAAAAAA3AP//AAAMAAEAAAA4AP7/AAAPAAAAAAA4AP//AAAPAAEAAAAFAA8AAAAIAAMAAAAFABAAAAAIAAMAAAAGAA8AAAAJAAMAAAAGABAAAAAJAAMAAABQAAkAAAAAAAUAAABQAAoAAAAAAAIAAABQAAsAAAAAAAMAAABQAAwAAAAAAAQAAABQAA0AAAAAAAUAAABQAA4AAAAAAAIAAABQAA8AAAAAAAMAAABQABAAAAAAAAQAAABQABEAAAAAAAUAAABQABIAAAAAAAIAAABQABMAAAAAAAMAAABQABQAAAAAAAQAAABQABUAAAAAAAUAAABQAPf/AAAAAAQAAABQAPj/AAAAAAUAAABQAPn/AAAAAAIAAABQAPr/AAAAAAMAAABQAPv/AAAAAAQAAABQAPz/AAAAAAUAAABQAP3/AAAAAAIAAABQAP7/AAAAAAMAAABQAP//AAAAAAQAAABQAAAAAAAAAAUAAABQAAEAAAAAAAIAAABQAAIAAAAAAAMAAABQAAMAAAAAAAQAAABQAAQAAAAAAAUAAABQAAUAAAAAAAIAAABQAAYAAAAAAAMAAABQAAcAAAAAAAQAAABQAAgAAAAAAAUAAAACAPn/AAAHAAMAAAACAPr/AAAHAAQAAAACAPv/AAAHAAUAAAACAPz/AAAHAAIAAAACAP3/AAAHAAMAAAACAP7/AAAHAAQAAAACAP//AAAHAAUAAAACAAAAAAAHAAIAAAACAPD/AAAHAAUAAAACAPH/AAAHAAIAAAACAPL/AAAHAAMAAAACAPP/AAAHAAQAAAACAPT/AAAHAAUAAAACAPX/AAAHAAIAAAACAPb/AAAHAAMAAAACAPf/AAAHAAQAAAACAPj/AAAHAAUAAAA2ABMAAAAMAAAAAAA2ABQAAAAMAAEAAAA=")
 tile_set = ExtResource("1_ejt80")
 
-[node name="Door" type="Sprite2D" parent="." unique_id=530753777]
-position = Vector2(90, -27.375)
-scale = Vector2(0.25, 0.25)
-texture = ExtResource("10_st46j")
-
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("19_i6emn")]
-position = Vector2(126, -27)
+position = Vector2(138, -30)
 
-[node name="Platform19" parent="." unique_id=2010816958 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform19" parent="." unique_id=2010816958 instance=ExtResource("13_31dcd")]
 position = Vector2(1836.0001, 585.00006)
 
-[node name="Platform20" parent="." unique_id=736307907 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform20" parent="." unique_id=736307907 instance=ExtResource("13_31dcd")]
 position = Vector2(1982.0001, 542.00006)
 
-[node name="Platform21" parent="." unique_id=1824732532 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform21" parent="." unique_id=1824732532 instance=ExtResource("13_31dcd")]
 position = Vector2(2134, 504.00006)
 
-[node name="Platform22" parent="." unique_id=1571835782 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform22" parent="." unique_id=1571835782 instance=ExtResource("13_31dcd")]
 position = Vector2(2270, 465.00003)
 
-[node name="Platform23" parent="." unique_id=1282770736 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform23" parent="." unique_id=1282770736 instance=ExtResource("13_31dcd")]
 position = Vector2(2172, 414.00003)
 
-[node name="Platform24" parent="." unique_id=1872496319 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform24" parent="." unique_id=1872496319 instance=ExtResource("13_31dcd")]
 position = Vector2(2018.0002, 372)
 
-[node name="Platform25" parent="." unique_id=565277815 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform25" parent="." unique_id=565277815 instance=ExtResource("13_31dcd")]
 position = Vector2(1873.0001, 331.00003)
 
-[node name="Platform26" parent="." unique_id=961838943 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform26" parent="." unique_id=961838943 instance=ExtResource("13_31dcd")]
 position = Vector2(1724, 302.00003)
 
-[node name="Platform28" parent="." unique_id=1545835108 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform28" parent="." unique_id=1545835108 instance=ExtResource("13_31dcd")]
 position = Vector2(1603, 226.00002)
 
-[node name="Platform29" parent="." unique_id=490764559 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform29" parent="." unique_id=490764559 instance=ExtResource("13_31dcd")]
 position = Vector2(1603, 152.00002)
 
-[node name="Platform30" parent="." unique_id=1515911004 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform30" parent="." unique_id=1515911004 instance=ExtResource("13_31dcd")]
 position = Vector2(1603, 87.000015)
 
-[node name="Platform31" parent="." unique_id=297490026 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform31" parent="." unique_id=297490026 instance=ExtResource("13_31dcd")]
 position = Vector2(1603, 18)
 
-[node name="Platform37" parent="." unique_id=942547267 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform37" parent="." unique_id=942547267 instance=ExtResource("13_31dcd")]
 position = Vector2(1603.0001, -50.000004)
 
-[node name="Platform32" parent="." unique_id=183214546 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform32" parent="." unique_id=183214546 instance=ExtResource("13_31dcd")]
 position = Vector2(1382.0001, -51)
 
-[node name="Platform33" parent="." unique_id=1046888454 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform33" parent="." unique_id=1046888454 instance=ExtResource("13_31dcd")]
 position = Vector2(1151.0001, -51)
 
-[node name="Platform34" parent="." unique_id=2012930370 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform34" parent="." unique_id=2012930370 instance=ExtResource("13_31dcd")]
 position = Vector2(916, -51)
 
-[node name="Platform35" parent="." unique_id=1206110243 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform35" parent="." unique_id=1206110243 instance=ExtResource("13_31dcd")]
 position = Vector2(583.00006, -14.000001)
 
-[node name="Platform36" parent="." unique_id=2127615770 groups=["Platform"] instance=ExtResource("13_31dcd")]
+[node name="Platform36" parent="." unique_id=2127615770 instance=ExtResource("13_31dcd")]
 position = Vector2(583.00006, -94)
 
 [node name="Player" parent="." unique_id=712376501 node_paths=PackedStringArray("UI", "SpawnPoint", "Fade") instance=ExtResource("12_31dcd")]
@@ -120,55 +114,55 @@ zoom = Vector2(1.6, 1.6)
 [node name="spawnMarker" parent="." unique_id=284729761 instance=ExtResource("13_506ao")]
 position = Vector2(117, 7)
 
-[node name="PlatformWeak4" parent="." unique_id=1727002278 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak4" parent="." unique_id=1727002278 instance=ExtResource("13_ux4pm")]
 position = Vector2(616, 611)
 
-[node name="PlatformWeak19" parent="." unique_id=1149221062 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak19" parent="." unique_id=1149221062 instance=ExtResource("13_ux4pm")]
 position = Vector2(718, 568)
 
-[node name="PlatformWeak20" parent="." unique_id=1751616974 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak20" parent="." unique_id=1751616974 instance=ExtResource("13_ux4pm")]
 position = Vector2(834, 611)
 
-[node name="PlatformWeak21" parent="." unique_id=1581589893 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak21" parent="." unique_id=1581589893 instance=ExtResource("13_ux4pm")]
 position = Vector2(946.00006, 570.00006)
 
-[node name="PlatformWeak22" parent="." unique_id=474764851 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak22" parent="." unique_id=474764851 instance=ExtResource("13_ux4pm")]
 position = Vector2(1076, 611)
 
-[node name="PlatformWeak23" parent="." unique_id=118149356 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak23" parent="." unique_id=118149356 instance=ExtResource("13_ux4pm")]
 position = Vector2(1206, 567.00006)
 
-[node name="PlatformWeak24" parent="." unique_id=1499755103 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak24" parent="." unique_id=1499755103 instance=ExtResource("13_ux4pm")]
 position = Vector2(1320.0001, 612)
 
-[node name="PlatformWeak25" parent="." unique_id=1396677670 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak25" parent="." unique_id=1396677670 instance=ExtResource("13_ux4pm")]
 position = Vector2(1713, 117)
 
-[node name="PlatformWeak26" parent="." unique_id=508236582 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak26" parent="." unique_id=508236582 instance=ExtResource("13_ux4pm")]
 position = Vector2(1838, 117)
 
-[node name="PlatformWeak27" parent="." unique_id=1115027004 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak27" parent="." unique_id=1115027004 instance=ExtResource("13_ux4pm")]
 position = Vector2(1956, 117)
 
-[node name="PlatformWeak28" parent="." unique_id=1665537405 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak28" parent="." unique_id=1665537405 instance=ExtResource("13_ux4pm")]
 position = Vector2(2080, 96)
 
-[node name="PlatformWeak29" parent="." unique_id=999478356 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak29" parent="." unique_id=999478356 instance=ExtResource("13_ux4pm")]
 position = Vector2(2176, 64)
 
-[node name="PlatformWeak30" parent="." unique_id=2052087946 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak30" parent="." unique_id=2052087946 instance=ExtResource("13_ux4pm")]
 position = Vector2(2269, 32)
 
-[node name="PlatformWeak31" parent="." unique_id=1841891699 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak31" parent="." unique_id=1841891699 instance=ExtResource("13_ux4pm")]
 position = Vector2(1492, -51)
 
-[node name="PlatformWeak32" parent="." unique_id=1241418933 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak32" parent="." unique_id=1241418933 instance=ExtResource("13_ux4pm")]
 position = Vector2(1268, -52)
 
-[node name="PlatformWeak33" parent="." unique_id=1096356720 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak33" parent="." unique_id=1096356720 instance=ExtResource("13_ux4pm")]
 position = Vector2(1036, -51)
 
-[node name="PlatformWeak34" parent="." unique_id=2061652667 groups=["Platform"] instance=ExtResource("13_ux4pm")]
+[node name="PlatformWeak34" parent="." unique_id=2061652667 instance=ExtResource("13_ux4pm")]
 position = Vector2(811, -51)
 
 [node name="Trap_Water" parent="." unique_id=2142204749 instance=ExtResource("13_wcti0")]
