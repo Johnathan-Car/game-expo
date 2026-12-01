@@ -114,7 +114,7 @@ animations = [{
 size = Vector2(38.666668, 26.666668)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cwsd6"]
-radius = 26.666668
+radius = 22.666668
 
 [node name="gunner" type="CharacterBody2D" unique_id=1343989843 groups=["enemy"]]
 scale = Vector2(1.5, 1.5)
