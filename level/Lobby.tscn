@@ -166,4 +166,3 @@ zoom = Vector2(1.6, 1.6)
 
 [node name="PlatformMoving3" parent="." unique_id=358027109 instance=ExtResource("2_016sa")]
 position = Vector2(1184.0001, 368)
-MoveTime = 2.7
