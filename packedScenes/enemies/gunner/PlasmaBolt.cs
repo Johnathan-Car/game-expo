@@ -7,11 +7,14 @@ public partial class PlasmaBolt : Area2D
 
     private Vector2 direction = Vector2.Right;
     private Vector2 startPosition;
+    private AnimatedSprite2D _sprite;
+    private float _hue = 0f;
 
     public override void _Ready()
     {
         startPosition = GlobalPosition;
         BodyEntered += OnBodyEntered;
+        _sprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
     }
 
     public void SetDirection(int facingDirection)
@@ -25,6 +28,9 @@ public partial class PlasmaBolt : Area2D
     public override void _PhysicsProcess(double delta)
     {
         GlobalPosition += direction * Speed * (float)delta;
+
+        _hue = Mathf.PosMod(_hue + (float)delta * 0.5f, 1.0f);
+        //_sprite.Modulate = Color.FromHsv(_hue, 1.0f, 1.0f); //rainbow mode 
 
         if (startPosition.DistanceTo(GlobalPosition) >= MaxDistance)
             QueueFree();
