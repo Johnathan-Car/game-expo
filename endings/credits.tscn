@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://cstmlhgdpi53r"]
+
+[ext_resource type="Script" uid="uid://dx2xdljqw568m" path="res://endings/Credits.cs" id="1_fuy48"]
+[ext_resource type="FontFile" uid="uid://bjpr5t15di3tf" path="res://fonts/Exo_2/Exo2-VariableFont_wght.ttf" id="1_sofxs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtd5m"]
+bg_color = Color(0.83266574, 0.6630212, 0.48154116, 1)
+
+[node name="Credits" type="Control" unique_id=1163071110]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fuy48")
+
+[node name="Panel" type="Panel" parent="." unique_id=709539124]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jtd5m")
+
+[node name="Label" type="Label" parent="Panel" unique_id=791810483]
+layout_mode = 0
+offset_left = 346.0
+offset_top = 39.0
+offset_right = 787.0
+offset_bottom = 92.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8745098)
+theme_override_fonts/font = ExtResource("1_sofxs")
+theme_override_font_sizes/font_size = 44
+text = "Thank you for playing!"
+
+[node name="Label2" type="Label" parent="Panel" unique_id=588699869]
+layout_mode = 0
+offset_left = 97.0
+offset_top = 167.0
+offset_right = 538.0
+offset_bottom = 220.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8745098)
+theme_override_fonts/font = ExtResource("1_sofxs")
+theme_override_font_sizes/font_size = 36
+text = "Team Members:
+Johnathan Carrion
+Pjark Sander"
+
+[node name="Label3" type="Label" parent="Panel" unique_id=1941650454]
+layout_mode = 0
+offset_left = 611.0
+offset_top = 167.0
+offset_right = 1052.0
+offset_bottom = 305.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8745098)
+theme_override_fonts/font = ExtResource("1_sofxs")
+theme_override_font_sizes/font_size = 36
+text = "Credits:
+Tilesets, Art, Audio, and 
+Music are all credited 
+on the Itch.io page"
+horizontal_alignment = 2
+
+[node name="Label4" type="Label" parent="Panel" unique_id=734803037]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 419.0
+offset_right = 902.0
+offset_bottom = 557.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8745098)
+theme_override_fonts/font = ExtResource("1_sofxs")
+theme_override_font_sizes/font_size = 36
+text = "Try to get all 15 stars to be the best Bot!"
+horizontal_alignment = 2
+
+[node name="StartButton" type="Button" parent="." unique_id=284289720]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.083000004
+anchor_bottom = 0.048
+offset_left = 438.0
+offset_top = 519.0
+offset_right = 638.384
+offset_bottom = 550.896
+theme_override_fonts/font = ExtResource("1_sofxs")
+theme_override_font_sizes/font_size = 40
+text = "Return to Lobby"

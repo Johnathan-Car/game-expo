@@ -29,7 +29,7 @@ public partial class Player : CharacterBody2D
     [Export] public float DeathFloatAcceleration = 3.0f;
     [Export] public float DeathFloatFriction = 0.5f;
 
-
+    public bool IsStationary = false;
 
     private AnimatedSprite2D _animation;
 
@@ -56,6 +56,14 @@ public partial class Player : CharacterBody2D
                 _deathStarted = true;
                 Death();
             }
+            return;
+        }
+
+        // For endings
+        else if(IsStationary)
+        {
+            Velocity = Vector2.Zero;
+            MoveAndSlide();
             return;
         }
 
@@ -255,6 +263,12 @@ public partial class Player : CharacterBody2D
                 PlayAnimation("idle");
             }
         }
+    }
+    
+    // Only for BadEnding
+    public void PlayDeathAnimation()
+    {
+        PlayAnimation("death");
     }
 
     // Specifically only for Weak Platform Delayed Deletion
