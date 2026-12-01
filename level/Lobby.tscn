@@ -22,6 +22,7 @@
 [sub_resource type="DrawableTexture2D" id="DrawableTexture2D_4v6l2"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
+position = Vector2(-944, -164)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1487749490]
 texture_filter = 1
@@ -129,7 +130,8 @@ position = Vector2(1171, -2)
 texture = ExtResource("7_d8li5")
 
 [node name="LobbyDoor" parent="." unique_id=1751574409 instance=ExtResource("9_dms85")]
-position = Vector2(565, 548)
+position = Vector2(575, 560)
+scale = Vector2(1.5, 1.5)
 LevelScene = ExtResource("9_8cdjh")
 
 [node name="lobby_star_display" parent="LobbyDoor" unique_id=1496084744 instance=ExtResource("10_mmlaa")]
@@ -140,7 +142,8 @@ offset_bottom = 4.0
 scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor2" parent="." unique_id=874289612 instance=ExtResource("9_dms85")]
-position = Vector2(1802, 548)
+position = Vector2(1803, 562)
+scale = Vector2(1.5, 1.5)
 DoorLevelId = 2
 LevelScene = ExtResource("10_vqojd")
 
@@ -152,7 +155,8 @@ offset_bottom = 4.0
 scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor3" parent="." unique_id=874215328 instance=ExtResource("9_dms85")]
-position = Vector2(763, 292)
+position = Vector2(763, 305)
+scale = Vector2(1.5, 1.5)
 DoorLevelId = 3
 LevelScene = ExtResource("11_bxoqe")
 
@@ -164,7 +168,8 @@ offset_bottom = -5.0
 scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor4" parent="." unique_id=1231356607 instance=ExtResource("9_dms85")]
-position = Vector2(1612, 293)
+position = Vector2(1608.0001, 305)
+scale = Vector2(1.5, 1.5)
 DoorLevelId = 4
 LevelScene = ExtResource("12_fox7w")
 
@@ -177,7 +182,8 @@ scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor5" parent="." unique_id=761299809 instance=ExtResource("9_dms85")]
 modulate = Color(1, 0.61, 0.6164999, 1)
-position = Vector2(1086, 4)
+position = Vector2(1086, 17)
+scale = Vector2(1.5, 1.5)
 DoorLevelId = 5
 LevelScene = ExtResource("13_g77en")
 

@@ -36,7 +36,8 @@ tile_map_data = PackedByteArray("AAACAAIAAAAHAAQAAAADAAIAAAAKAAEAAAACAAEAAAAHAAM
 tile_set = ExtResource("1_ejt80")
 
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("19_i6emn")]
-position = Vector2(138, -30)
+position = Vector2(139, -15)
+scale = Vector2(1.5, 1.5)
 
 [node name="Platform19" parent="." unique_id=2010816958 instance=ExtResource("13_31dcd")]
 position = Vector2(1836.0001, 585.00006)

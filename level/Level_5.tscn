@@ -42,8 +42,8 @@ tile_set = ExtResource("1_7h3r7")
 
 [node name="Door" type="Sprite2D" parent="." unique_id=1481487942]
 texture_filter = 1
-position = Vector2(1172, 546)
-scale = Vector2(2, 2)
+position = Vector2(1171, 561)
+scale = Vector2(1.5, 1.5)
 texture = ExtResource("3_e6xlv")
 
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("4_e6xlv")]

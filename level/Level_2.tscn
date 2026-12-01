@@ -34,7 +34,8 @@ tile_map_data = PackedByteArray("AAAAAAAAAAAGAAwAAAAAAAEAAAAGAAwAAAABAAEAAAAGAAw
 tile_set = ExtResource("1_2fx2p")
 
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("3_ghxyr")]
-position = Vector2(138, 546)
+position = Vector2(138, 562)
+scale = Vector2(1.5, 1.5)
 
 [node name="Player" parent="." unique_id=712376501 node_paths=PackedStringArray("UI", "SpawnPoint", "Fade") instance=ExtResource("11_4exvx")]
 position = Vector2(157, 583)
