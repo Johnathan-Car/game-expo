@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://db22kyexgv2je" path="res://GameExpo Files/Assets/Player/PlayerSpritesheet.png" id="1_ejud0"]
 [ext_resource type="Script" uid="uid://cxrckicqq4855" path="res://packedScenes/player/Player.cs" id="1_v0kym"]
 [ext_resource type="PackedScene" uid="uid://c8xo2fs47jbhj" path="res://packedScenes/player/save_point.tscn" id="2_sp377"]
+[ext_resource type="AudioStream" uid="uid://840v7to55nf4" path="res://audio/sound effects/Player/Death/Death.wav" id="4_h8tks"]
+[ext_resource type="AudioStream" uid="uid://d3cpdhjrr1myn" path="res://audio/sound effects/Items/KeyCardCollected.wav" id="5_b114v"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v0kym"]
 atlas = ExtResource("1_ejud0")
@@ -195,3 +197,10 @@ autoplay = "idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1291639749]
 position = Vector2(-0.75, 4)
 shape = SubResource("RectangleShape2D_psd60")
+
+[node name="DeathSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1202476609]
+stream = ExtResource("4_h8tks")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1440097126]
+stream = ExtResource("5_b114v")
+volume_db = -40.013

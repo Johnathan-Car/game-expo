@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dx2xdljqw568m" path="res://endings/Credits.cs" id="1_fuy48"]
 [ext_resource type="FontFile" uid="uid://bjpr5t15di3tf" path="res://fonts/Exo_2/Exo2-VariableFont_wght.ttf" id="1_sofxs"]
+[ext_resource type="AudioStream" uid="uid://bmjlr32ngfol1" path="res://audio/music/Extra Music/Dungeon Theme by CodeManu.mp3" id="3_r55q6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtd5m"]
 bg_color = Color(0.83266574, 0.6630212, 0.48154116, 1)
@@ -84,5 +85,9 @@ offset_bottom = 550.896
 theme_override_fonts/font = ExtResource("1_sofxs")
 theme_override_font_sizes/font_size = 40
 text = "Return to Lobby"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=844406781]
+stream = ExtResource("3_r55q6")
+autoplay = true
 
 [connection signal="pressed" from="StartButton" to="." method="ReturnToLobbyPressed"]

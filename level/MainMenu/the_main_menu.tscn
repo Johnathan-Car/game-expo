@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ba80go3dtcn1e" path="res://level/MainMenu/MainMenuImage.png" id="2_eagrn"]
 [ext_resource type="FontFile" uid="uid://bjpr5t15di3tf" path="res://fonts/Exo_2/Exo2-VariableFont_wght.ttf" id="2_xcxe7"]
 [ext_resource type="Texture2D" uid="uid://c0lrsnjpd0x3f" path="res://level/MainMenu/MainMenuImage2.png" id="4_vyeex"]
+[ext_resource type="AudioStream" uid="uid://b0yx85d33548h" path="res://audio/music/Main Menu/deuslower-atmosphere-dark-fantasy-dungeon-synthpiano-verse-248215.mp3" id="5_5t3c6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtd5m"]
 bg_color = Color(0.5128995, 0.83997923, 0.9498603, 1)
@@ -172,6 +173,11 @@ X
 F
 BackSpace
 Tab"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1874636460]
+stream = ExtResource("5_5t3c6")
+volume_db = 2.281
+autoplay = true
 
 [connection signal="pressed" from="MainMenuScreen/StartButton" to="." method="StartButtonPressed"]
 [connection signal="pressed" from="MainMenuScreen/SettingsButton" to="." method="SettingsButtonPressed"]

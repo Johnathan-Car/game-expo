@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://nxkhmi12go8b" path="res://packedScenes/traps/trap_laser.tscn" id="14_mbl8p"]
 [ext_resource type="PackedScene" uid="uid://csgdduphmjyt8" path="res://packedScenes/interactableEnvironment/camera.tscn" id="14_mq1fm"]
 [ext_resource type="PackedScene" uid="uid://c3twwem3od5gv" path="res://packedScenes/UI/camera_text.tscn" id="15_tpi3k"]
+[ext_resource type="AudioStream" uid="uid://cxti8kbn7fa1v" path="res://audio/music/Level Music/Level1&2 Music/s_deion-scarlett-30-sec-electronic-techno-dance-music-528562.mp3" id="17_mq1fm"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
 script = ExtResource("1_mbl8p")
@@ -130,3 +131,8 @@ CameraMessage = "Save points are a times mandatory to progress"
 [node name="CameraText" parent="Camera2" unique_id=1598068912 instance=ExtResource("15_tpi3k")]
 offset_bottom = 0.16802979
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2129726222]
+stream = ExtResource("17_mq1fm")
+volume_db = -0.456
+autoplay = true
