@@ -39,9 +39,9 @@ anchors_preset = -1
 anchor_right = 0.083000004
 anchor_bottom = 0.048
 offset_left = 482.0
-offset_top = 163.0
+offset_top = 299.0
 offset_right = 612.384
-offset_bottom = 194.896
+offset_bottom = 330.896
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 40
 text = "Start Game"
@@ -52,12 +52,25 @@ anchors_preset = -1
 anchor_right = 0.083000004
 anchor_bottom = 0.048
 offset_left = 482.0
-offset_top = 291.0
+offset_top = 445.0
 offset_right = 612.384
-offset_bottom = 322.896
+offset_bottom = 476.896
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 40
 text = "Controls"
+
+[node name="Title" type="Label" parent="." unique_id=1500468980]
+layout_mode = 0
+offset_left = 295.0
+offset_top = 127.0
+offset_right = 968.0
+offset_bottom = 200.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = ExtResource("2_xcxe7")
+theme_override_font_sizes/font_size = 60
+text = "Good Bots Follow Orders"
 
 [node name="SettingsMenuScreen" type="Panel" parent="." unique_id=2068056582]
 visible = false
