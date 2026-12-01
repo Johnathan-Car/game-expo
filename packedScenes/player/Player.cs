@@ -289,7 +289,7 @@ public partial class Player : CharacterBody2D
         await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
         if (Fade != null)
         {
-            Fade.FadeToBlack();
+            Fade.FadeToColor(Colors.Black);
         }
         else
         {

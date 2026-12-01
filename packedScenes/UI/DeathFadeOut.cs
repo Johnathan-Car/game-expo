@@ -9,8 +9,9 @@ public partial class DeathFadeOut : CanvasLayer
 		_fade = GetNode<ColorRect>("ColorRect");
 	}
 
-	public async void FadeToBlack()
+	public async void FadeToColor(Color fadeColor)
 	{
+		_fade.Color = new Color(fadeColor.R, fadeColor.G, fadeColor.B, 0);
 		// Allows the fade to be visible
 		_fade.Visible = true;
 
@@ -23,6 +24,13 @@ public partial class DeathFadeOut : CanvasLayer
 		await ToSignal(tween, "finished");
 
 		// The Restart
-		GetTree().ReloadCurrentScene();
+		if(fadeColor == Colors.Black)
+		{
+			GetTree().ReloadCurrentScene();
+		}
+		else
+		{
+			// nothing
+		}
 	}
 }

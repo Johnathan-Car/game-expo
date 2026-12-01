@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://ent8oxiq7kcv"]
+
+[ext_resource type="Script" uid="uid://bhwrv5y06l25c" path="res://endings/GoodEnding.cs" id="1_lxxu2"]
+[ext_resource type="FontFile" uid="uid://cphacfptokatg" path="res://fonts/Orbitron/Orbitron-VariableFont_wght.ttf" id="2_v15j8"]
+[ext_resource type="PackedScene" uid="uid://cxsb7uo0gxofi" path="res://packedScenes/player/player.tscn" id="3_tsfs1"]
+[ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="4_v15j8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4v6l2"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="GoodEnding" type="Node2D" unique_id=2005336729 node_paths=PackedStringArray("MyLabel", "MyLabel2", "MyPlayer", "Fade")]
+script = ExtResource("1_lxxu2")
+MyLabel = NodePath("Control/Panel/Label")
+MyLabel2 = NodePath("Control/Panel/Label2")
+MyPlayer = NodePath("Player")
+Fade = NodePath("DeathFadeOut")
+
+[node name="Control" type="Control" parent="." unique_id=587944507]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="Control" unique_id=1911294103]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.800001
+anchor_bottom = 16.2
+theme_override_styles/panel = SubResource("StyleBoxFlat_4v6l2")
+
+[node name="Label" type="Label" parent="Control/Panel" unique_id=1344727893]
+layout_mode = 0
+offset_left = 319.0
+offset_top = 120.0
+offset_right = 455.0
+offset_bottom = 146.0
+theme_override_fonts/font = ExtResource("2_v15j8")
+theme_override_font_sizes/font_size = 22
+text = "Now hold up"
+
+[node name="Label2" type="Label" parent="Control/Panel" unique_id=1924334021]
+layout_mode = 0
+offset_left = 319.0
+offset_top = 208.0
+offset_right = 455.0
+offset_bottom = 234.0
+theme_override_fonts/font = ExtResource("2_v15j8")
+theme_override_font_sizes/font_size = 22
+text = "Now hold up"
+
+[node name="Player" parent="." unique_id=712376501 instance=ExtResource("3_tsfs1")]
+position = Vector2(551, 470)
+scale = Vector2(1.3, 1.3)
+Speed = 0.0
+
+[node name="DeathFadeOut" parent="." unique_id=595020671 instance=ExtResource("4_v15j8")]
