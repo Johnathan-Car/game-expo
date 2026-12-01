@@ -49,6 +49,7 @@ texture = ExtResource("3_e6xlv")
 modulate = Color(0.83341604, 0.596902, 0.4737475, 1)
 texture_filter = 1
 position = Vector2(1172, -1727)
+final = true
 
 [node name="Target8" parent="." unique_id=1422826097 instance=ExtResource("7_jyct5")]
 position = Vector2(1354, -1050)
