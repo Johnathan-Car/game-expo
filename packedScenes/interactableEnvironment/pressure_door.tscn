@@ -90,7 +90,7 @@ scale = Vector2(0.9999994, 0.9999994)
 shape = SubResource("RectangleShape2D_daf6h")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=66905364]
-modulate = Color(0.45923895, 0.76774335, 0.9152241, 1)
+modulate = Color(0.6992, 0.85008, 0.92, 1)
 texture_filter = 1
 position = Vector2(0, 44)
 rotation = 1.5707964
