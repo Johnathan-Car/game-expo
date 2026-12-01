@@ -37,6 +37,7 @@ public partial class PressureDoor : StaticBody2D
 		GD.Print("Door Closing!");
         if (_sprite.Animation != "default")
             _sprite.Play("default");
+        _doorSoundEffect.Play();
         _collision.SetDeferred("disabled", false);
 	}
 }
