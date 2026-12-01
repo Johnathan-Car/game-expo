@@ -44,6 +44,7 @@ public partial class Gunner : CharacterBody2D
     private Vector2 patrolPositionA;
     private Vector2 patrolPositionB;
     private Vector2 currentPatrolTarget;
+    private AudioStreamPlayer _laserGunSoundEffect;
 
 
     public override void _Ready()
@@ -56,6 +57,8 @@ public partial class Gunner : CharacterBody2D
         shootPoint = GetNode<Marker2D>("gunflip/weapon/ShootPoint");
 
         weapon.AnimationFinished += OnWeaponAnimationFinished;
+
+        _laserGunSoundEffect = GetNode<AudioStreamPlayer>("LaserGunSoundEffect");
 
         // Player reference
         player = GetTree().GetFirstNodeInGroup("player") as Player;
@@ -365,6 +368,7 @@ public partial class Gunner : CharacterBody2D
 
         // Spawn projectile when firing animation finishes
         SpawnPlasmaBolt();
+        _laserGunSoundEffect.Play();
 
         // Shooting sequence complete
         isFiring = false;

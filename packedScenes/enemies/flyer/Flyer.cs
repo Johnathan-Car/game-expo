@@ -8,6 +8,7 @@ public partial class Flyer : CharacterBody2D
     [Export] public float ChaseSpeed = 140f;
     [Export] public float WanderPause = 1.0f;
     [Export] public float ExplosionDelay = 4.0f;
+    private AudioStreamPlayer _explosionSoundEffect;
 
     //used to handle states
     private enum FlyerState
@@ -42,6 +43,8 @@ public partial class Flyer : CharacterBody2D
         sprite = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
         detection = GetNode<Area2D>("detection");
         explodeRadius = GetNode<Area2D>("explode_radius");
+
+        _explosionSoundEffect = GetNode<AudioStreamPlayer>("ExplosionSoundEffect");
 
         sprite.AnimationFinished += OnAnimationFinished;
 
@@ -185,6 +188,7 @@ public partial class Flyer : CharacterBody2D
 
         // Play the first frame so the player can see the start of the explosion
         sprite.Play("explodeStart");
+        _explosionSoundEffect.Play();
     }
 
     private void KillPlayersInRadius()

@@ -36,8 +36,8 @@ public partial class Player : CharacterBody2D
     private bool _isHidden = false;
 
     private AudioStreamPlayer _deathSoundEffect;
-    //private AudioStreamPlayer _KeyCardCollectedSoundEffect;
-    //private AudioStreamPlayer _StarCollectedSoundEffect;
+    private AudioStreamPlayer _KeyCardCollectedSoundEffect;
+    private AudioStreamPlayer _StarCollectedSoundEffect;
 
     
     public override void _Ready()
@@ -49,8 +49,8 @@ public partial class Player : CharacterBody2D
         _hasKey = false;
         GD.Print(_hasKey);
         _deathSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
-        //__KeyCardCollectedSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
-        //_StarCollectedSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
+        _KeyCardCollectedSoundEffect = GetNode<AudioStreamPlayer>("KeyCardCollectedSoundEffect");
+        _StarCollectedSoundEffect = GetNode<AudioStreamPlayer>("StarCollectedSoundEffect");
 
     }
 
@@ -218,6 +218,7 @@ public partial class Player : CharacterBody2D
                         GD.Print("The player touched a Keycard!");
                         UI.ChangeImage("res://GameExpo Files/Assets/Items/key_card.png");
                         _hasKey = true;
+                        _KeyCardCollectedSoundEffect.Play();
                     }
                     else if (collider.IsInGroup("STAR"))
                     {
@@ -226,6 +227,7 @@ public partial class Player : CharacterBody2D
 
                         // Record this level's collectible star
                         _hasStar = true;
+                        _StarCollectedSoundEffect.Play();
                     }
 
                     // Delete the Collectable

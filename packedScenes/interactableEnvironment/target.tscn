@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d1amjnns6i8n7" path="res://packedScenes/interactableEnvironment/Target.cs" id="1_trtpv"]
 [ext_resource type="Texture2D" uid="uid://cfltnh1ywov8f" path="res://GameExpo Files/Assets/Items/target_new.png" id="2_trtpv"]
+[ext_resource type="AudioStream" uid="uid://cg3bo0eony58o" path="res://audio/sound effects/Environmental Objects/Target/TargetActivate.wav" id="3_wldm0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qot3j"]
 size = Vector2(35, 39)
@@ -28,3 +29,7 @@ debug_color = Color(0.639087, 0.49122268, 0.5151412, 0.41960785)
 modulate = Color(1, 0.08333331, 0, 1)
 texture_filter = 1
 texture = ExtResource("2_trtpv")
+
+[node name="TargetSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1602084253]
+stream = ExtResource("3_wldm0")
+volume_db = 5.967

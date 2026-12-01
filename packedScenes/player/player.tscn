@@ -4,7 +4,8 @@
 [ext_resource type="Script" uid="uid://cxrckicqq4855" path="res://packedScenes/player/Player.cs" id="1_v0kym"]
 [ext_resource type="PackedScene" uid="uid://c8xo2fs47jbhj" path="res://packedScenes/player/save_point.tscn" id="2_sp377"]
 [ext_resource type="AudioStream" uid="uid://840v7to55nf4" path="res://audio/sound effects/Player/Death/Death.wav" id="4_h8tks"]
-[ext_resource type="AudioStream" uid="uid://d3cpdhjrr1myn" path="res://audio/sound effects/Items/KeyCardCollected.wav" id="5_b114v"]
+[ext_resource type="AudioStream" uid="uid://bd0h4bc1x816j" path="res://audio/sound effects/Items/KeyCardCollected.wav" id="5_b114v"]
+[ext_resource type="AudioStream" uid="uid://due5kvims63lm" path="res://audio/sound effects/Items/StarCollected.wav" id="6_e0gcj"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v0kym"]
 atlas = ExtResource("1_ejud0")
@@ -201,6 +202,10 @@ shape = SubResource("RectangleShape2D_psd60")
 [node name="DeathSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1202476609]
 stream = ExtResource("4_h8tks")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1440097126]
+[node name="KeyCardCollectedSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1440097126]
 stream = ExtResource("5_b114v")
-volume_db = -40.013
+volume_db = -13.16
+
+[node name="StarCollectedSoundEffect" type="AudioStreamPlayer" parent="." unique_id=87691465]
+stream = ExtResource("6_e0gcj")
+volume_db = -11.456

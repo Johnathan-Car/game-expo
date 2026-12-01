@@ -208,3 +208,4 @@ position = Vector2(1184.0001, 368)
 stream = ExtResource("17_mmlaa")
 volume_db = -11.404
 autoplay = true
+parameters/looping = true
