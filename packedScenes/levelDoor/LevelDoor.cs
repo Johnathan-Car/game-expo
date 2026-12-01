@@ -3,6 +3,7 @@ using Godot;
 public partial class LevelDoor : Area2D
 {
     [Export] public PressurePlate PressurePlate;
+    [Export] public bool final = false;
 
     private AnimatedSprite2D _animatedSprite;
     private Label _prompt;
@@ -136,7 +137,10 @@ public partial class LevelDoor : Area2D
         if (level != null)
         {
             bool star = _player.hasStar();
-            level.FinishLevel(star);
+            if (!final)
+                level.FinishLevel(star);
+            else
+                level.FinishFinalLevel(star);
         }
     }
 }
