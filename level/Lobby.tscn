@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://b1rg13t1n4pgm" path="res://packedScenes/spawnLocation/spawnMarker.tscn" id="13_016sa"]
 [ext_resource type="PackedScene" uid="uid://btguob75uqjib" path="res://level/Level_5.tscn" id="13_g77en"]
 [ext_resource type="PackedScene" uid="uid://c8dbfittjusu7" path="res://packedScenes/UI/death_fade_out.tscn" id="15_016sa"]
+[ext_resource type="AudioStream" uid="uid://c62kp6rv41p4p" path="res://audio/music/Lobby Music/htb-music-material-dungeon-514796.mp3" id="17_mmlaa"]
 
 [sub_resource type="DrawableTexture2D" id="DrawableTexture2D_4v6l2"]
 
@@ -202,3 +203,8 @@ zoom = Vector2(1.6, 1.6)
 
 [node name="PlatformMoving3" parent="." unique_id=358027109 instance=ExtResource("2_016sa")]
 position = Vector2(1184.0001, 368)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1726673207]
+stream = ExtResource("17_mmlaa")
+volume_db = -11.404
+autoplay = true

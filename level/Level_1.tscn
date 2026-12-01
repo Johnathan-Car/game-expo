@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://jauxjs5i578d" path="res://packedScenes/enemies/walker/walker.tscn" id="15_ophcd"]
 [ext_resource type="PackedScene" uid="uid://geqdehxpopw1" path="res://packedScenes/interactableEnvironment/pressure_door.tscn" id="15_u3v7k"]
 [ext_resource type="PackedScene" uid="uid://ds4qlu1ft6oqw" path="res://packedScenes/levelDoor/levelDoor.tscn" id="17_gcyl3"]
+[ext_resource type="AudioStream" uid="uid://cxti8kbn7fa1v" path="res://audio/music/Level Music/Level1&2 Music/s_deion-scarlett-30-sec-electronic-techno-dance-music-528562.mp3" id="18_bgush"]
 [ext_resource type="PackedScene" uid="uid://csgdduphmjyt8" path="res://packedScenes/interactableEnvironment/camera.tscn" id="18_fare0"]
 [ext_resource type="PackedScene" uid="uid://c3twwem3od5gv" path="res://packedScenes/UI/camera_text.tscn" id="19_plre0"]
 
@@ -145,3 +146,8 @@ CameraMessage = "Utilize your save state effectively to get out of tight spots."
 [node name="CameraText" parent="Camera4" unique_id=1858127174 instance=ExtResource("19_plre0")]
 offset_bottom = 0.16802979
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=479473976]
+stream = ExtResource("18_bgush")
+volume_db = -0.456
+autoplay = true

@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://b1cr7oomjphee" path="res://packedScenes/enemies/gunner/gunner.tscn" id="16_wcti0"]
 [ext_resource type="PackedScene" uid="uid://c3twwem3od5gv" path="res://packedScenes/UI/camera_text.tscn" id="17_6i8fd"]
 [ext_resource type="PackedScene" uid="uid://ds4qlu1ft6oqw" path="res://packedScenes/levelDoor/levelDoor.tscn" id="19_i6emn"]
+[ext_resource type="AudioStream" uid="uid://bcg11cm1l5mi2" path="res://audio/music/Level Music/Level3&4 Music/monume-dark-techno-background-music-457043.mp3" id="20_st46j"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
 script = ExtResource("1_wcti0")
@@ -231,3 +232,6 @@ CameraMessage = "You will have to move fast in order to survive out there."
 [node name="CameraText" parent="Camera" unique_id=1201405201 instance=ExtResource("17_6i8fd")]
 offset_bottom = 0.16802979
 metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=723019170]
+stream = ExtResource("20_st46j")

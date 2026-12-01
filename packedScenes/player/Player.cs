@@ -35,6 +35,11 @@ public partial class Player : CharacterBody2D
 
     private bool _isHidden = false;
 
+    private AudioStreamPlayer _deathSoundEffect;
+    //private AudioStreamPlayer _KeyCardCollectedSoundEffect;
+    //private AudioStreamPlayer _StarCollectedSoundEffect;
+
+    
     public override void _Ready()
     {
         _animation = GetNode<AnimatedSprite2D>("AnimatedSprite2D");
@@ -43,6 +48,10 @@ public partial class Player : CharacterBody2D
         respawnPoint = this.GlobalPosition;
         _hasKey = false;
         GD.Print(_hasKey);
+        _deathSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
+        //__KeyCardCollectedSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
+        //_StarCollectedSoundEffect = GetNode<AudioStreamPlayer>("DeathSoundEffect");
+
     }
 
     public override void _PhysicsProcess(double delta)
@@ -286,10 +295,11 @@ public partial class Player : CharacterBody2D
     private async void Death()
     {
         PlayAnimation("death");
+        _deathSoundEffect.Play();
         await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
         if (Fade != null)
         {
-            Fade.FadeToBlack();
+            Fade.FadeToColor(Colors.Black);
         }
         else
         {

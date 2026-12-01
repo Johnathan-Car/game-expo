@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://cjqrrwsqaa6u6" path="res://packedScenes/items/key_card.tscn" id="22_qicwp"]
 [ext_resource type="PackedScene" uid="uid://daidwjkvgvsv7" path="res://packedScenes/enemies/flyer/flyer.tscn" id="23_e6xlv"]
 [ext_resource type="PackedScene" uid="uid://b437l2q36yuqy" path="res://packedScenes/interactableEnvironment/cage.tscn" id="23_jyct5"]
+[ext_resource type="AudioStream" uid="uid://4emgw3fcgk8g" path="res://audio/music/Level Music/Level5 Music/commboo-retroid-380318.mp3" id="24_jyct5"]
 
 [node name="SimpleLevel" type="Node2D" unique_id=376345198]
 script = ExtResource("1_jyct5")
@@ -369,3 +370,8 @@ position = Vector2(994, -534)
 
 [node name="Cage" parent="." unique_id=774649428 instance=ExtResource("23_jyct5")]
 position = Vector2(863, 585)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=365207525]
+stream = ExtResource("24_jyct5")
+volume_db = -0.456
+autoplay = true
