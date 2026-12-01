@@ -14,18 +14,24 @@ public partial class PressureDoor : StaticBody2D
 		_pressurePlate.PlateActivated += OpenDoor;
 		_pressurePlate.PlateDeactivated += CloseDoor;
 
-		_collision.SetDeferred("disabled", IsOpen);
+		if (IsOpen)
+		{
+			OpenDoor();
+		}
 	}
 	public void OpenDoor()
 	{
 		GD.Print("Door Opening!");
-		_sprite.Play("open");
+		if (_sprite.Animation != "open")
+			_sprite.Play("open");
 		_collision.SetDeferred("disabled", true);
 	}
 
 	public void CloseDoor()
 	{
 		GD.Print("Door Closing!");
-		_collision.SetDeferred("disabled", false);
+        if (_sprite.Animation != "default")
+            _sprite.Play("default");
+        _collision.SetDeferred("disabled", false);
 	}
 }

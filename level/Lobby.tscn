@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://br8u16jo7ro58" path="res://level/Level_1.tscn" id="9_8cdjh"]
 [ext_resource type="Texture2D" uid="uid://dmhwo6m551lt5" path="res://GameExpo Files/Assets/Tilemaps/tile2/Decor/Individual_PNGs/SpawnPoint.png" id="9_57ysv"]
 [ext_resource type="PackedScene" uid="uid://cystkxc1n7shc" path="res://packedScenes/lobbyDoors/lobbyDoor.tscn" id="9_dms85"]
+[ext_resource type="PackedScene" uid="uid://chlgbihii8hb7" path="res://packedScenes/lobbyDoors/lobby_star_display.tscn" id="10_mmlaa"]
 [ext_resource type="PackedScene" uid="uid://bkhpacll7c4qx" path="res://level/Level_2.tscn" id="10_vqojd"]
 [ext_resource type="PackedScene" uid="uid://d2bt28wp66hh0" path="res://level/Level_3.tscn" id="11_bxoqe"]
 [ext_resource type="Texture2D" uid="uid://deyx80t2k6v4d" path="res://GameExpo Files/Assets/Tilemaps/tile2/Traps/Individual_PNGs/laser_spikes_deactivate/tile007.png" id="11_pqkpw"]
@@ -130,26 +131,61 @@ texture = ExtResource("7_d8li5")
 position = Vector2(565, 548)
 LevelScene = ExtResource("9_8cdjh")
 
+[node name="lobby_star_display" parent="LobbyDoor" unique_id=1496084744 instance=ExtResource("10_mmlaa")]
+offset_left = 82.5
+offset_top = -46.0
+offset_right = 232.5
+offset_bottom = 4.0
+scale = Vector2(0.5, 0.5)
+
 [node name="LobbyDoor2" parent="." unique_id=874289612 instance=ExtResource("9_dms85")]
 position = Vector2(1802, 548)
 DoorLevelId = 2
 LevelScene = ExtResource("10_vqojd")
+
+[node name="lobby_star_display2" parent="LobbyDoor2" unique_id=1593229032 instance=ExtResource("10_mmlaa")]
+offset_left = -151.5
+offset_top = -46.0
+offset_right = -1.5
+offset_bottom = 4.0
+scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor3" parent="." unique_id=874215328 instance=ExtResource("9_dms85")]
 position = Vector2(763, 292)
 DoorLevelId = 3
 LevelScene = ExtResource("11_bxoqe")
 
+[node name="lobby_star_display4" parent="LobbyDoor3" unique_id=1306165294 instance=ExtResource("10_mmlaa")]
+offset_left = 56.0
+offset_top = -55.0
+offset_right = 206.0
+offset_bottom = -5.0
+scale = Vector2(0.5, 0.5)
+
 [node name="LobbyDoor4" parent="." unique_id=1231356607 instance=ExtResource("9_dms85")]
 position = Vector2(1612, 293)
 DoorLevelId = 4
 LevelScene = ExtResource("12_fox7w")
+
+[node name="lobby_star_display3" parent="LobbyDoor4" unique_id=2009004628 instance=ExtResource("10_mmlaa")]
+offset_left = -118.0
+offset_top = -53.5
+offset_right = 32.0
+offset_bottom = -3.5
+scale = Vector2(0.5, 0.5)
 
 [node name="LobbyDoor5" parent="." unique_id=761299809 instance=ExtResource("9_dms85")]
 modulate = Color(1, 0.61, 0.6164999, 1)
 position = Vector2(1086, 4)
 DoorLevelId = 5
 LevelScene = ExtResource("13_g77en")
+
+[node name="lobby_star_display5" parent="LobbyDoor5" unique_id=651704612 instance=ExtResource("10_mmlaa")]
+offset_left = 10.5
+offset_top = -63.5
+offset_right = 160.5
+offset_bottom = -13.5
+scale = Vector2(0.5, 0.5)
 
 [node name="spawnMarker" parent="." unique_id=284729761 instance=ExtResource("13_016sa")]
 position = Vector2(1184, 567)
