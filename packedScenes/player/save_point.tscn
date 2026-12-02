@@ -1,9 +1,92 @@
 [gd_scene format=3 uid="uid://c8xo2fs47jbhj"]
 
+[ext_resource type="Gradient" uid="uid://boygdyc8nd5o" path="res://shenanigans/color_ramp_purple_white.tres" id="1_fve3x"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_iaj2k"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_s07oe"]
+width = 2
+height = 2
+noise = SubResource("FastNoiseLite_iaj2k")
+color_ramp = ExtResource("1_fve3x")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_25jux"]
+seed = 500
+frequency = 0.681
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_otl2s"]
+width = 2
+height = 2
+noise = SubResource("FastNoiseLite_25jux")
+color_ramp = ExtResource("1_fve3x")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_jd2tu"]
+seed = 5632
+frequency = 0.0367
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7jkox"]
+width = 2
+height = 2
+noise = SubResource("FastNoiseLite_jd2tu")
+color_ramp = ExtResource("1_fve3x")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_bghke"]
+seed = 315426
+frequency = 0.1009
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_yyvjr"]
+width = 2
+height = 2
+noise = SubResource("FastNoiseLite_bghke")
+color_ramp = ExtResource("1_fve3x")
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_dcmlh"]
+frames = 4
+speed_scale = 5.0
+frame_0/texture = SubResource("NoiseTexture2D_s07oe")
+frame_1/texture = SubResource("NoiseTexture2D_otl2s")
+frame_1/duration = 1.0
+frame_2/texture = SubResource("NoiseTexture2D_7jkox")
+frame_2/duration = 1.0
+frame_3/texture = SubResource("NoiseTexture2D_yyvjr")
+frame_3/duration = 1.0
+
+[sub_resource type="Curve" id="Curve_fve3x"]
+_limits = [0.0, 100.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 42.524918), 127.61816, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_c13qa"]
+curve = SubResource("Curve_fve3x")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vng5k"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 0.01
+spread = 180.0
+flatness = 1.0
+initial_velocity_max = 10.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = 0.99999774
+linear_accel_max = 2.9999976
+damping_max = 1.0
+damping_curve = SubResource("CurveTexture_c13qa")
+
 [node name="SavePoint" type="Node2D" unique_id=1149098343]
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=225928659]
+visible = false
 position = Vector2(4.7683716e-07, -9.536743e-07)
 scale = Vector2(1.052, 1)
 color = Color(1, 0.1764706, 1, 1)
 polygon = PackedVector2Array(-2.4, -2.4, 0, -3, 2.4, -2.4, 3, 0, 2.4, 2.4, 0, 3, -2.4, 2.4, -3, 0)
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=227490787]
+texture_filter = 1
+amount = 10
+texture = SubResource("AnimatedTexture_dcmlh")
+lifetime = 1.5
+randomness = 1.0
+trail_lifetime = 0.34
+process_material = SubResource("ParticleProcessMaterial_vng5k")

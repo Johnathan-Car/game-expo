@@ -122,7 +122,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rnxko"]
-size = Vector2(26.666668, 11.666666)
+size = Vector2(24, 8)
 
 [node name="Trap_Spike" type="StaticBody2D" unique_id=716427772 groups=["TRAP"]]
 script = ExtResource("1_vgdcf")
@@ -134,7 +134,7 @@ sprite_frames = SubResource("SpriteFrames_nvox3")
 animation = &"on"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=153230164]
-position = Vector2(0, 6.25)
+position = Vector2(0, 9)
 scale = Vector2(1.5, 1.5)
 shape = SubResource("RectangleShape2D_rnxko")
 

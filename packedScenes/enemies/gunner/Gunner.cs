@@ -12,7 +12,7 @@ public partial class Gunner : CharacterBody2D
 
     [Export] public float PatrolSpeed = 45.0f;
     [Export] public float ChaseSpeed = 90.0f;
-    [Export] public float ArrivalDistance = 3.0f;
+    [Export] public float ArrivalDistance = 15.0f;
     [Export] public float ChaseCooldown = 1.0f;
 
     [Export] public PackedScene PlasmaBoltScene;

@@ -19,22 +19,9 @@ public partial class LevelController : Node2D
         //timer
         float requiredTime = GameManager.TimeLimits[LevelId - 1];
 
-        float personalBest = GameManager.Levels[LevelId].BestTime;
-
-        float targetTime;
-
-        if (personalBest > 0 && personalBest != requiredTime)
-        {
-            targetTime = personalBest;
-        }
-        else
-        {
-            targetTime = requiredTime;
-        }
-
         Label timer = GetNode<Label>("Player/UI/TimerText");
 
-        timer.Text = $"{elapsedTime:F2} / {targetTime:F2}s";
+        timer.Text = $"{elapsedTime:F2} / {requiredTime:F2}s";
 
         if (elapsedTime > requiredTime){ 
             timer.Modulate = Colors.Red; 
@@ -74,10 +61,13 @@ public partial class LevelController : Node2D
 
         // Record completion and time in the  GameManager
         GameManager.CompleteLevel(LevelId, elapsedTime);
+
         if (star)
         {
             GameManager.CollectLevelStar(LevelId);
         }
+
+        GD.Print("Final Level total: " + GameManager.GetTotalStars() + " , collectible star " +  GameManager.HasCollectedStar(LevelId));
 
         // Return to lobby
         //GetTree().ChangeSceneToFile("res://level/Lobby.tscn");

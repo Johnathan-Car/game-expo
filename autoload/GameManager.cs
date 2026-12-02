@@ -17,7 +17,7 @@ public partial class GameManager : Node
     public static Dictionary<int, LevelProgress> Levels = new();
 
     // Time limits for levels 1-5, in seconds
-    public static float[] TimeLimits = { 25f, 35f, 75f, 35f, 110f };
+    public static float[] TimeLimits = { 25f, 40f, 75f, 45f, 125f };
 
     public override void _EnterTree()
     {
@@ -88,6 +88,9 @@ public partial class GameManager : Node
 
         int stars = 0;
 
+        if (Levels[levelId].Completed)
+            stars++;
+
         if (Levels[levelId].TimeStar)
             stars++;
 
@@ -104,6 +107,9 @@ public partial class GameManager : Node
 
         foreach (var level in Levels.Values)
         {
+            if (level.Completed)
+                total++;
+
             if (level.TimeStar)
                 total++;
 
