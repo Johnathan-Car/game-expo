@@ -1,6 +1,6 @@
 using Godot;
 
-public partial class Star : StaticBody2D
+public partial class Star : Area2D
 {
     [Export] public int LevelId = 1;
 

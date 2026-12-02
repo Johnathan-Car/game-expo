@@ -28,7 +28,9 @@ public partial class TrapSpike : StaticBody2D
 		_timer.WaitTime = 3.0;
 		_timer.Timeout += OnTimerTimeout;
 
-		await ToSignal(GetTree().CreateTimer(TimerOffset), SceneTreeTimer.SignalName.Timeout);
+        Player = GetTree().GetFirstNodeInGroup("player") as Player;
+
+        await ToSignal(GetTree().CreateTimer(TimerOffset), SceneTreeTimer.SignalName.Timeout);
 		_timer.Start();
 	}
 
@@ -38,6 +40,7 @@ public partial class TrapSpike : StaticBody2D
         {
             _animation.Play(animationName);
         }
+
 		float distance = GlobalPosition.DistanceTo(Player.GlobalPosition);
 
 		if (distance <= AudioRange)

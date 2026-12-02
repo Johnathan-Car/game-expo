@@ -64,3 +64,17 @@ located somewhere in the
 level. If its gray, then you 
 haven't found it yet.\";"
 horizontal_alignment = 2
+
+[node name="TimerText" type="Label" parent="." unique_id=385712324]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.056
+anchor_bottom = 0.22900002
+offset_left = 274.0
+offset_top = 18.0
+offset_right = 426.96
+offset_bottom = 87.96191
+theme_override_fonts/font = ExtResource("4_aax16")
+theme_override_font_sizes/font_size = 12
+text = "TIMER"
+horizontal_alignment = 1

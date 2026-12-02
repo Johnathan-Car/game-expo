@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dh1d2ncln8fda"]
+
+[ext_resource type="Script" uid="uid://bp37rk05alvsf" path="res://packedScenes/platforms/PlatformMovingLobby.cs" id="1_ci2tl"]
+[ext_resource type="Texture2D" uid="uid://csk0txga08ok8" path="res://GameExpo Files/Assets/Platforms/moving_platform.png" id="2_ebtqe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e170f"]
+atlas = ExtResource("2_ebtqe")
+region = Rect2(0, 0, 50, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxtom"]
+atlas = ExtResource("2_ebtqe")
+region = Rect2(50, 0, 50, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5e4nm"]
+atlas = ExtResource("2_ebtqe")
+region = Rect2(100, 0, 50, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4say"]
+atlas = ExtResource("2_ebtqe")
+region = Rect2(150, 0, 50, 40)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cwsd6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e170f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxtom")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5e4nm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4say")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_qnqow"]
+points = PackedVector2Array(23, 0, 23, -13, -23, -13, -23, 0, 0, 15)
+
+[node name="PlatformMovingLobby" type="AnimatableBody2D" unique_id=373096010 groups=["Platform"]]
+scale = Vector2(1.3, 1.3)
+script = ExtResource("1_ci2tl")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1371857667]
+texture_filter = 1
+position = Vector2(4.7683716e-07, -0.76923037)
+scale = Vector2(1.1461539, 1.2307694)
+sprite_frames = SubResource("SpriteFrames_cwsd6")
+autoplay = "default"
+frame_progress = 0.5260113
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=343023326]
+shape = SubResource("ConvexPolygonShape2D_qnqow")
+one_way_collision = true

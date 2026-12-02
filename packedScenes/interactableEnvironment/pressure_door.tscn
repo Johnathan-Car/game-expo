@@ -13,7 +13,7 @@
 [ext_resource type="AudioStream" uid="uid://cckcl7v14muar" path="res://audio/sound effects/Environmental Objects/Door/universfield-opening-metal-door-199581.mp3" id="11_mm58i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_daf6h"]
-size = Vector2(50.000008, 480.00012)
+size = Vector2(176.0001, 480.00012)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_cwsd6"]
 animations = [{
@@ -86,7 +86,7 @@ texture = ExtResource("1_daf6h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=974417652]
 modulate = Color(0.28627452, 0.7607843, 1, 1)
-position = Vector2(5.960459e-07, 7.915492e-05)
+position = Vector2(2.6226044e-06, 7.915492e-05)
 scale = Vector2(0.9999994, 0.9999994)
 shape = SubResource("RectangleShape2D_daf6h")
 

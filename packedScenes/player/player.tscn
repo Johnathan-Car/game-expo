@@ -181,6 +181,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_psd60"]
 size = Vector2(37.5, 28)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cwsd6"]
+size = Vector2(38, 28)
+
 [node name="Player" type="CharacterBody2D" unique_id=712376501 groups=["player"]]
 collision_layer = 3
 collision_mask = 3
@@ -214,3 +217,11 @@ volume_db = -11.456
 [node name="MovingSoundEffect" type="AudioStreamPlayer" parent="." unique_id=575017101]
 stream = ExtResource("7_syll5")
 volume_db = 2.983
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1168470225]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1343582320]
+position = Vector2(-1, 4)
+shape = SubResource("RectangleShape2D_cwsd6")
+
+[connection signal="area_entered" from="Area2D" to="." method="OnAreaDetectorAreaEntered"]
