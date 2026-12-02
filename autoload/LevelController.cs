@@ -80,6 +80,14 @@ public partial class LevelController : Node2D
         }
 
         // Return to lobby
-        GetTree().ChangeSceneToFile("res://level/Lobby.tscn");
+        //GetTree().ChangeSceneToFile("res://level/Lobby.tscn");
+        if(GameManager.GetTotalStars() < 10)
+        {
+            GetTree().ChangeSceneToFile("res://endings/bad_ending.tscn");
+        }
+        else if(GameManager.GetTotalStars() >= 10)
+        {
+            GetTree().ChangeSceneToFile("res://endings/good_ending.tscn");
+        }
     }
 }
