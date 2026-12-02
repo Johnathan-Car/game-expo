@@ -222,30 +222,6 @@ public partial class Player : CharacterBody2D
                    // GD.Print(_playerHit);
                 }
 
-                
-                // Collectables
-                if (collider.IsInGroup("COLLECTABLE"))
-                {
-                    if (collider.IsInGroup("KEYCARD"))
-                    {
-                        GD.Print("The player touched a Keycard!");
-                        UI.ChangeImage("res://GameExpo Files/Assets/Items/key_card.png");
-                        _hasKey = true;
-                        _KeyCardCollectedSoundEffect.Play();
-                    }
-                    else if (collider.IsInGroup("STAR"))
-                    {
-                        GD.Print("The player touched a Star!");
-                        UI.ChangeImage2("res://GameExpo Files/Assets/Items/Star.png");
-
-                        // Record this level's collectible star
-                        _hasStar = true;
-                        _StarCollectedSoundEffect.Play();
-                    }
-
-                    // Delete the Collectable
-                    collider.QueueFree();
-                }
 
                 if (collider.IsInGroup("CAGE"))
                 {
@@ -257,6 +233,8 @@ public partial class Player : CharacterBody2D
                     }
                 }
             }
+
+
             //
 
             // Flip character
@@ -288,7 +266,35 @@ public partial class Player : CharacterBody2D
             }
         }
     }
-    
+
+    private void OnAreaDetectorAreaEntered(Area2D area)
+    {
+        // Collectibles
+        if (area.IsInGroup("COLLECTABLE"))
+        {
+            if (area.IsInGroup("KEYCARD"))
+            {
+                GD.Print("The player touched a Keycard!");
+
+                UI.ChangeImage("res://GameExpo Files/Assets/Items/key_card.png");
+
+                _hasKey = true;
+                _KeyCardCollectedSoundEffect.Play();
+            }
+            else if (area.IsInGroup("STAR"))
+            {
+                GD.Print("The player touched a Star!");
+
+                UI.ChangeImage2("res://GameExpo Files/Assets/Items/Star.png");
+
+                _hasStar = true;
+                _StarCollectedSoundEffect.Play();
+            }
+
+            area.QueueFree();
+        }
+    }
+
     // Only for BadEnding
     public void PlayDeathAnimation()
     {

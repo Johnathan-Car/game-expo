@@ -17,7 +17,7 @@ public partial class GameManager : Node
     public static Dictionary<int, LevelProgress> Levels = new();
 
     // Time limits for levels 1-5, in seconds
-    public static float[] TimeLimits = { 60f, 75f, 90f, 100f, 120f };
+    public static float[] TimeLimits = { 25f, 35f, 75f, 35f, 110f };
 
     public override void _EnterTree()
     {

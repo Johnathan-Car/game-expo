@@ -15,12 +15,35 @@ public partial class LevelController : Node2D
 
         elapsedTime += (float)delta;
 
-        // Timer UI NOT YET ADDED PROPPERLY ONLY CODE NO PHYSICAL NODE
-        if (HasNode("UI/TimerLabel"))
+  
+        //timer
+        float requiredTime = GameManager.TimeLimits[LevelId - 1];
+
+        float personalBest = GameManager.Levels[LevelId].BestTime;
+
+        float targetTime;
+
+        if (personalBest > 0 && personalBest != requiredTime)
         {
-            GetNode<Label>("UI/TimerLabel").Text =
-                Mathf.CeilToInt(elapsedTime).ToString();
+            targetTime = personalBest;
         }
+        else
+        {
+            targetTime = requiredTime;
+        }
+
+        Label timer = GetNode<Label>("Player/UI/TimerText");
+
+        timer.Text = $"{elapsedTime:F2} / {targetTime:F2}s";
+
+        if (elapsedTime > requiredTime){ 
+            timer.Modulate = Colors.Red; 
+        }
+        else
+        { 
+            timer.Modulate = Colors.White; 
+        }
+        
     }
 
     public void FinishLevel(bool star) // End of level stuff

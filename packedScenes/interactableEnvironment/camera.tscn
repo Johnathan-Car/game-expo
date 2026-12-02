@@ -13,6 +13,7 @@ size = Vector2(155, 167)
 script = ExtResource("1_twj44")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1927229483]
+texture_filter = 1
 texture = ExtResource("2_vbkay")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=665217700]

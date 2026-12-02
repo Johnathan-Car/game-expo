@@ -26,18 +26,20 @@ public partial class PressureDoor : StaticBody2D
 	{
 		GD.Print("Door Opening!");
 		if (_sprite.Animation != "open")
+		{
 			_sprite.Play("open");
-		_doorSoundEffect.Play();
-		_sprite.Play("open");
+			_doorSoundEffect.Play();
+		}
 		_collision.SetDeferred("disabled", true);
 	}
 
 	public void CloseDoor()
 	{
 		GD.Print("Door Closing!");
-        if (_sprite.Animation != "default")
-            _sprite.Play("default");
-        _doorSoundEffect.Play();
+        if (_sprite.Animation != "default"){
+			_sprite.Play("default");
+			_doorSoundEffect.Play();
+		}
         _collision.SetDeferred("disabled", false);
 	}
 }

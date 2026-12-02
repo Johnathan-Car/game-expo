@@ -7,7 +7,9 @@ public partial class Ui : Panel
 	[Export] public TextureRect MyTextureRect2;
 	[Export] public Label MyLabel;
 	[Export] public Label MyLabel2;
-	private bool _showInfo = false;
+    [Export] public Label TimerText;
+
+    private bool _showInfo = false;
 
 	public override void _Ready()
 	{
