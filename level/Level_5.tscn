@@ -49,7 +49,8 @@ texture = ExtResource("3_e6xlv")
 [node name="LevelDoor" parent="." unique_id=1751574409 instance=ExtResource("4_e6xlv")]
 modulate = Color(0.83341604, 0.596902, 0.4737475, 1)
 texture_filter = 1
-position = Vector2(1172, -1727)
+position = Vector2(1172, -1713)
+scale = Vector2(1.5, 1.5)
 final = true
 
 [node name="Target8" parent="." unique_id=1422826097 instance=ExtResource("7_jyct5")]
@@ -213,14 +214,14 @@ position = Vector2(1801, -1647.0001)
 position = Vector2(1646.0001, -1647.0001)
 
 [node name="PlatformMoving5" parent="." unique_id=373096010 instance=ExtResource("21_vgean")]
-position = Vector2(1104.0001, -727.00006)
+position = Vector2(1104.0001, -709.00006)
 collision_layer = 4
 collision_mask = 4
-Speed = 90.0
-MoveTime = 3.2
+Speed = 80.0
+MoveTime = 4.0
 
 [node name="PlatformMoving6" parent="." unique_id=994938535 instance=ExtResource("21_vgean")]
-position = Vector2(1228, -727.00006)
+position = Vector2(1228, -709)
 collision_layer = 4
 collision_mask = 4
 Speed = 90.0
@@ -339,10 +340,10 @@ position = Vector2(1177, -718)
 Player = NodePath("../Player")
 
 [node name="PatrolPointA" type="Marker2D" parent="walker4" unique_id=1422644290]
-position = Vector2(-70.000015, 0)
+position = Vector2(-84.66668, 0)
 
 [node name="PatrolPointB" type="Marker2D" parent="walker4" unique_id=341805360]
-position = Vector2(53.999992, -0.6666667)
+position = Vector2(72.66666, -0.6666667)
 
 [node name="gunner" parent="." unique_id=1906667883 node_paths=PackedStringArray("Player") instance=ExtResource("22_c5uoa")]
 position = Vector2(968.00006, -806)

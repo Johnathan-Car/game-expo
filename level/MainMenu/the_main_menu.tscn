@@ -155,7 +155,8 @@ Jump
 Hide
 Save-State
 Load-State
-Menu UI"
+Menu UI
+Restart Level"
 
 [node name="ControlsList2" type="Label" parent="SettingsMenuScreen" unique_id=1120619773]
 layout_mode = 0
@@ -172,7 +173,8 @@ Spacebar
 X
 F
 BackSpace
-Tab"
+Tab
+Esc"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1874636460]
 stream = ExtResource("5_5t3c6")

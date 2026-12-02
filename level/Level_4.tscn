@@ -226,9 +226,12 @@ position = Vector2(24.666676, 0)
 
 [node name="flyer" parent="." unique_id=34506200 instance=ExtResource("15_mk45s")]
 position = Vector2(471, 287)
+WanderRadius = 20.0
 
 [node name="flyer2" parent="." unique_id=902056629 instance=ExtResource("15_mk45s")]
 position = Vector2(196, 287)
+WanderRadius = 20.0
+WanderSpeed = 5.0
 
 [node name="Camera" parent="." unique_id=1985037826 node_paths=PackedStringArray("Player") instance=ExtResource("16_mk45s")]
 position = Vector2(252, -89)

@@ -13,7 +13,7 @@ public partial class Walker : CharacterBody2D
 
     [Export] public float PatrolSpeed = 45.0f;
     [Export] public float ChaseSpeed = 90.0f;
-    [Export] public float ArrivalDistance = 3.0f;
+    [Export] public float ArrivalDistance = 15.0f;
     [Export] public float ChaseCooldown = 1.0f;
 
     private float chaseCooldownTimer = 0.0f;
@@ -126,9 +126,7 @@ public partial class Walker : CharacterBody2D
 
         if (state == WalkerState.Chase)
         {
-            targetPosition = playerDetected
-                ? player.GlobalPosition
-                : new Vector2(lastKnownPlayerX, GlobalPosition.Y);
+            targetPosition = playerDetected? player.GlobalPosition: new Vector2(lastKnownPlayerX, GlobalPosition.Y);
 
             movementSpeed = ChaseSpeed;
 

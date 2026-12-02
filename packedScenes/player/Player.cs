@@ -78,12 +78,23 @@ public partial class Player : CharacterBody2D
 
         else
         {
+            
+
             if (Input.IsActionJustPressed("DEATH"))
             {
+                if (!_hasSaved)
+                {
+                    return;
+                }
                 respawn();
 
                 _deathFloatMode = true;
                 _deathFloatTimer = DeathFloatDuration;
+            }
+
+            if (Input.IsActionJustPressed("Restart"))
+            {
+                _playerHit = true;
             }
 
             if (!_hasSaved && Input.IsActionJustPressed("save"))

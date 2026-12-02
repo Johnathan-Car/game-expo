@@ -123,17 +123,11 @@ public partial class Flyer : CharacterBody2D
         wanderTimer -= delta;
 
         if (wanderTimer <= 0f ||
-            GlobalPosition.DistanceTo(wanderTarget) < 8f)
+            GlobalPosition.DistanceTo(wanderTarget) < 10f)
         {
             PickWanderTarget();
         }
 
-        /* Needs to be removed
-        GlobalPosition = GlobalPosition.MoveToward(
-            wanderTarget,
-            WanderSpeed * delta
-        );
-        */
         Vector2 direction = GlobalPosition.DirectionTo(wanderTarget);
         Velocity = direction * WanderSpeed;
 
@@ -154,12 +148,13 @@ public partial class Flyer : CharacterBody2D
 
     private void ExplodeMovement(float delta)
     {
-        /* Needs to be removed
-        GlobalPosition = GlobalPosition.MoveToward(
-            targetPosition,
-            ChaseSpeed * delta
-        );
-        */
+
+        if (GlobalPosition.DistanceTo(targetPosition) < 20f)
+        {
+            Velocity = Vector2.Zero;
+            MoveAndSlide();
+            return;
+        }
 
         Vector2 direction = GlobalPosition.DirectionTo(targetPosition);
         Velocity = direction * ChaseSpeed;
