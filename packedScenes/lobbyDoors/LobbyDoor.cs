@@ -100,7 +100,14 @@ public partial class LobbyDoor : Area2D
         }
         else if (_isUnlocked)
         {
-            _prompt.Text = "Press Enter";
+            bool hasController = Input.GetConnectedJoypads().Count > 0;
+            if (hasController) {
+                _prompt.Text = "Press B";
+            } else
+            {
+                _prompt.Text = "Press Enter";
+            }
+                
             _prompt.Visible = true;
         }
         else
