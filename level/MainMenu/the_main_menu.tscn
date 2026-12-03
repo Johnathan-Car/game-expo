@@ -12,6 +12,9 @@ bg_color = Color(0.5128995, 0.83997923, 0.9498603, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xcxe7"]
 bg_color = Color(0.6297569, 0.8669897, 0.4536426, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4v6l2"]
+bg_color = Color(0.11372549, 0.11372549, 0.11372549, 0.44705883)
+
 [node name="TheMainMenu" type="Control" unique_id=2140344611]
 layout_mode = 3
 anchors_preset = 15
@@ -22,6 +25,7 @@ grow_vertical = 2
 script = ExtResource("1_ou6wn")
 
 [node name="MainMenuScreen" type="Panel" parent="." unique_id=277269571]
+visible = false
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
@@ -74,7 +78,6 @@ theme_override_font_sizes/font_size = 60
 text = "Good Bots Follow Orders"
 
 [node name="SettingsMenuScreen" type="Panel" parent="." unique_id=2068056582]
-visible = false
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
@@ -91,10 +94,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.083000004
 anchor_bottom = 0.048
-offset_left = 482.0
-offset_top = 428.0
-offset_right = 612.384
-offset_bottom = 459.896
+offset_left = 439.0
+offset_top = 431.0
+offset_right = 547.86017
+offset_bottom = 456.896
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 40
 text = "Back
@@ -129,23 +132,31 @@ offset_bottom = 240.0
 theme_override_fonts/font = ExtResource("2_xcxe7")
 text = "Off"
 
+[node name="Panel" type="Panel" parent="SettingsMenuScreen" unique_id=1802559881]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 306.0
+offset_right = 360.0
+offset_bottom = 622.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4v6l2")
+
 [node name="ControlsText" type="Label" parent="SettingsMenuScreen" unique_id=1815651961]
 layout_mode = 0
-offset_left = 428.0
-offset_top = 117.0
-offset_right = 521.0
-offset_bottom = 151.0
+offset_left = 107.0
+offset_top = 312.0
+offset_right = 313.0
+offset_bottom = 346.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
-text = "Controls"
+text = "Keyboard  Controls"
 
 [node name="ControlsList" type="Label" parent="SettingsMenuScreen" unique_id=965646187]
 layout_mode = 0
-offset_left = 545.0
-offset_top = 117.0
-offset_right = 666.0
-offset_bottom = 338.0
+offset_left = 79.0
+offset_top = 358.0
+offset_right = 223.0
+offset_bottom = 611.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
@@ -160,10 +171,10 @@ Restart Level"
 
 [node name="ControlsList2" type="Label" parent="SettingsMenuScreen" unique_id=1120619773]
 layout_mode = 0
-offset_left = 696.0
-offset_top = 117.0
-offset_right = 813.0
-offset_bottom = 338.0
+offset_left = 230.0
+offset_top = 358.0
+offset_right = 347.0
+offset_bottom = 611.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
 theme_override_fonts/font = ExtResource("2_xcxe7")
 theme_override_font_sizes/font_size = 24
@@ -175,6 +186,61 @@ F
 BackSpace
 Tab
 Esc"
+
+[node name="Panel2" type="Panel" parent="SettingsMenuScreen" unique_id=1411331536]
+layout_mode = 0
+offset_left = 713.0
+offset_top = 306.0
+offset_right = 1088.0
+offset_bottom = 622.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4v6l2")
+
+[node name="ControlsText2" type="Label" parent="SettingsMenuScreen" unique_id=710012747]
+layout_mode = 0
+offset_left = 795.0
+offset_top = 312.0
+offset_right = 1008.0
+offset_bottom = 346.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_fonts/font = ExtResource("2_xcxe7")
+theme_override_font_sizes/font_size = 24
+text = "Controller  Controls"
+
+[node name="ControlsList3" type="Label" parent="SettingsMenuScreen" unique_id=823446281]
+layout_mode = 0
+offset_left = 726.0
+offset_top = 358.0
+offset_right = 870.0
+offset_bottom = 611.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_fonts/font = ExtResource("2_xcxe7")
+theme_override_font_sizes/font_size = 24
+text = "Left 
+Right
+Jump
+Hide
+Save-State
+Load-State
+Menu UI
+Restart Level"
+
+[node name="ControlsList4" type="Label" parent="SettingsMenuScreen" unique_id=782082836]
+layout_mode = 0
+offset_left = 877.0
+offset_top = 358.0
+offset_right = 1068.0
+offset_bottom = 611.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7294118)
+theme_override_fonts/font = ExtResource("2_xcxe7")
+theme_override_font_sizes/font_size = 24
+text = "Left (Left Stick)
+Right (Left Stick)
+A (Bottom Action)
+X (Left Action)
+Left Shoulder
+Right Shoulder
+Start/Menu
+B (Right Action)"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1874636460]
 stream = ExtResource("5_5t3c6")
