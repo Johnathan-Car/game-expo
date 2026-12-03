@@ -72,3 +72,4 @@ theme_override_font_sizes/font_size = 12
 
 [node name="DoorReadySoundEffect" type="AudioStreamPlayer" parent="." unique_id=547879306]
 stream = ExtResource("6_d11c8")
+volume_db = -4.875

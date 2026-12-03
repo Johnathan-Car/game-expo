@@ -126,7 +126,7 @@ shape = SubResource("RectangleShape2D_cdhau")
 
 [node name="LaserTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=185992213]
 stream = ExtResource("22_6uyk4")
-volume_db = -4.876
+volume_db = -7.043
 pitch_scale = 0.81
 
 [node name="SpikeTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=598295271]

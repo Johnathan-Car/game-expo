@@ -205,14 +205,15 @@ shape = SubResource("RectangleShape2D_psd60")
 
 [node name="DeathSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1202476609]
 stream = ExtResource("4_h8tks")
+volume_db = -1.0
 
 [node name="KeyCardCollectedSoundEffect" type="AudioStreamPlayer" parent="." unique_id=1440097126]
 stream = ExtResource("5_b114v")
-volume_db = -13.16
+volume_db = -9.66
 
 [node name="StarCollectedSoundEffect" type="AudioStreamPlayer" parent="." unique_id=87691465]
 stream = ExtResource("6_e0gcj")
-volume_db = -11.456
+volume_db = -8.956
 
 [node name="MovingSoundEffect" type="AudioStreamPlayer" parent="." unique_id=575017101]
 stream = ExtResource("7_syll5")

@@ -143,7 +143,7 @@ autostart = true
 
 [node name="SpikeTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1437707132]
 stream = ExtResource("25_wlnge")
-volume_db = -5.958
+volume_db = -9.75
 pitch_scale = 0.67
 
 [node name="LaserTrapSoundEffect" type="AudioStreamPlayer2D" parent="." unique_id=1626705853]

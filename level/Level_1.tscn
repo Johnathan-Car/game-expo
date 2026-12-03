@@ -154,6 +154,6 @@ metadata/_edit_use_anchors_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=479473976]
 stream = ExtResource("18_bgush")
-volume_db = -0.456
+volume_db = -3.164
 autoplay = true
 parameters/looping = true

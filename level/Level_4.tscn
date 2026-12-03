@@ -244,4 +244,5 @@ metadata/_edit_use_anchors_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=723019170]
 stream = ExtResource("20_st46j")
+autoplay = true
 parameters/looping = true

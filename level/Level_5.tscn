@@ -399,6 +399,6 @@ position = Vector2(863, 585)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=365207525]
 stream = ExtResource("24_jyct5")
-volume_db = -0.456
+volume_db = -4.248
 autoplay = true
 parameters/looping = true

@@ -180,7 +180,7 @@ parameters/looping = true
 [node name="Camera" parent="." unique_id=1985037826 node_paths=PackedStringArray("Player") instance=ExtResource("19_n2fv3")]
 position = Vector2(1184, 471)
 Player = NodePath("../Player")
-CameraMessage = "Welcome, Good Bot... You are here for assessment. Do not disappoint me. Complete the levels on this floor to progress."
+CameraMessage = "Welcome Bot. You are here for assessment. Do not disappoint me. Complete the levels on this floor to progress."
 
 [node name="CameraText" parent="Camera" unique_id=1201405201 instance=ExtResource("20_pqkpw")]
 offset_bottom = 0.16802979
