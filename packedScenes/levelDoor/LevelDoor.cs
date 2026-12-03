@@ -126,7 +126,15 @@ public partial class LevelDoor : Area2D
         }
         else
         {
-            _prompt.Text = "Press Enter";
+            bool hasController = Input.GetConnectedJoypads().Count > 0;
+            if (hasController)
+            {
+                _prompt.Text = "Press B";
+            }
+            else
+            {
+                _prompt.Text = "Press Enter";
+            }
             _doorReadySoundEffect.Play();
             _prompt.Visible = true;
         }
